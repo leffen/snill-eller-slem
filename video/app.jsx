@@ -20,6 +20,10 @@ function Bilde({ s, dur }) {
       <motion.img src={s.bilde} className="bakgrunn" initial={{ scale: 1.0 }} animate={{ scale: 1.09 }}
         transition={{ duration: dur, ease: 'linear' }} />
       <div className="slor" />
+      {s.team && (
+        <motion.div className="team" initial={{ opacity: 0, scale: 0.8, rotate: -4 }} animate={{ opacity: 1, scale: 1, rotate: -3 }}
+          transition={{ delay: 0.3, type: 'spring', stiffness: 140 }}>🎄 {s.team}</motion.div>
+      )}
       <div className="tekstboks">
         {s.over && <motion.div className="over" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>{s.over}</motion.div>}
         <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>{s.tittel}</motion.h1>
