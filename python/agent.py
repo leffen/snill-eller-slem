@@ -13,8 +13,6 @@ from contextvars import ContextVar
 from dataclasses import dataclass
 from pathlib import Path
 
-import anthropic
-
 from hendelser import hendelse, kutt, ny_hendelsesfil
 
 
@@ -32,8 +30,12 @@ def _les_env(fil: Path) -> None:
 
 # .env ligger i roten av repoet, felles for node/ og python/.
 _les_env(Path(__file__).resolve().parent.parent / ".env")
+# Ligger repoet i en workshop-mappe med en felles .env, leses den også.
+_les_env(Path(__file__).resolve().parent.parent.parent / ".env")
 
-MODELL = os.environ.get("MODELL", "claude-sonnet-5-5")
+import cloudflare  # noqa: E402  (leses etter .env, så CF_MODELL i .env virker)
+
+MODELL = cloudflare.CF_MODELL
 
 # Stopper en agent som går i ring før den brenner opp kostnadstaket.
 # Gjelder per agent: verksmesteren og hver nisse har hver sine runder.
@@ -56,18 +58,6 @@ _forbruk_lås = threading.Lock()
 # Ber modellen om flere verktøy i samme runde, kjøres de samtidig. Da jobber
 # nissene parallelt. PARALLELT=0 i .env gir den gamle, én-og-én-oppførselen.
 PARALLELT = os.environ.get("PARALLELT", "1").strip() != "0"
-
-_klient = None
-
-
-def hent_klient() -> anthropic.Anthropic:
-    global _klient
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        raise RuntimeError("Mangler ANTHROPIC_API_KEY. Kopier .env.example til .env i roten av repoet og lim inn nøkkelen.")
-    if _klient is None:
-        _klient = anthropic.Anthropic()
-    return _klient
-
 
 @dataclass
 class Svar:
@@ -115,14 +105,7 @@ def _løkke(system, oppgave, verktøy, navn, ikon, nivå) -> Svar:
     siste_tekst = ""
 
     for runde in range(1, MAX_ITERASJONER + 1):
-        svar = hent_klient().messages.create(
-            model=MODELL,
-            max_tokens=16000,
-            output_config={"effort": "medium"},
-            system=system,
-            tools=[v["definisjon"] for v in aktive],
-            messages=messages,
-        )
+        svar = cloudflare.spør(system=system, verktøy=[v["definisjon"] for v in aktive], messages=messages)
 
         messages.append({"role": "assistant", "content": svar.content})
         bruk = svar.usage

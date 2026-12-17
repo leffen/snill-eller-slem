@@ -3,13 +3,13 @@
 import os
 import sys
 
-from agent import kjør_agent
+from agent import MODELL, kjør_agent
 from verksted import eksempel_oppgave, verksmester
 
-if not os.environ.get("ANTHROPIC_API_KEY"):
-    sys.exit("Mangler ANTHROPIC_API_KEY. Kopier .env.example til .env i roten av repoet og lim inn nøkkelen.")
+if not os.environ.get("CLOUDFLARE_API_TOKEN"):
+    sys.exit("Mangler CLOUDFLARE_ACCOUNT_ID og CLOUDFLARE_API_TOKEN i .env.")
 
 oppgave = " ".join(sys.argv[1:]) or eksempel_oppgave
-print(f"\n🎄 {oppgave}\n", flush=True)
+print(f"\n🎄 {oppgave}\n🧠 {MODELL} på Cloudflare Workers AI\n", flush=True)
 
 kjør_agent(**verksmester, oppgave=oppgave)

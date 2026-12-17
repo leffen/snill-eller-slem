@@ -1,0 +1,316 @@
+
+🎄 PR #212 har kommet inn. Gå gjennom den og si om den er snill eller slem.
+🧠 @cf/deepseek-ai/deepseek-v4.1-flash-1214 på Cloudflare Workers AI
+
+🎅 verksmesteren → les_pr {"pr": 212}
+🎅 verksmesteren   ✓ les_pr: 2154 tegn tilbake
+🎅 verksmesteren ⇉ 3 verktøy samtidig
+🎅 verksmesteren → spor_sikkerhetsnissen {"oppdrag": "PR #212 i dette repoet: \"Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten\". Forfatter: Marte Mandelid. Branch `deling-og-eksport` → `main`.\n\nHva PR-en sie … (2051 tegn)
+  🔐 sikkerhetsnissen 📨 PR #212 i dette repoet: "Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten". Forfatter: Marte Mandelid. Branch `deling-og-eksport` → `main`.
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen Hva PR-en sier den gjør:
+  🔐 sikkerhetsnissen 1. Foresatte kan lage en delingslenke til ønskelisten (POST /deling/lister/:listeId). Familien åpner den uten å logge inn (GET /deling/:token) og ser fornavn og ønsker, ikke adresse. Lenken går ut etter 30 dager.
+  🔐 sikkerhetsnissen 2. Verksmesteren kan søke i alle ønsker og se hvor mange som ønsker seg det samme (GET /onsk … (2009 tegn)
+🎅 verksmesteren → spor_lesbarhetsnissen {"oppdrag": "PR #212 i dette repoet: \"Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten\". Forfatter: Marte Mandelid. Branch `deling-og-eksport` → `main`.\n\nHva PR-en sie … (1929 tegn)
+  🔍 lesbarhetsnissen 📨 PR #212 i dette repoet: "Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten". Forfatter: Marte Mandelid. Branch `deling-og-eksport` → `main`.
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen Hva PR-en sier den gjør:
+  🔍 lesbarhetsnissen 1. Foresatte kan lage en delingslenke til ønskelisten (POST /deling/lister/:listeId). Familien åpner den uten å logge inn (GET /deling/:token) og ser fornavn og ønsker, ikke adresse. Lenken går ut etter 30 dager.
+  🔍 lesbarhetsnissen 2. Verksmesteren kan søke i alle ønsker og se hvor mange som ønsker seg det samme (GET /onsk … (1887 tegn)
+🎅 verksmesteren → spor_testnissen {"oppdrag": "PR #212 i dette repoet: \"Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten\". Forfatter: Marte Mandelid. Branch `deling-og-eksport` → `main`. PR-en påstår und … (1949 tegn)
+  🧪 testnissen 📨 PR #212 i dette repoet: "Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten". Forfatter: Marte Mandelid. Branch `deling-og-eksport` → `main`. PR-en påstår under Testing: "Tester lagt til for alt nytt. npm test er grønn lokalt."
+  🧪 testnissen 
+  🧪 testnissen Hva PR-en sier den gjør:
+  🧪 testnissen 1. Foresatte kan lage en delingslenke til ønskelisten (POST /deling/lister/:listeId). Familien åpner den uten å logge inn (GET /deling/:token) og ser fornavn og ønsker, ikke adresse. Lenken går ut etter 30 dager.
+  🧪 testnissen 2. Ver … (1905 tegn)
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → les_retningslinjer {}
+  🧪 testnissen → les_diff {"pr": 212}
+  🧪 testnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🧪 testnissen   ✓ les_diff: 11658 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_retningslinjer {}
+  🔍 lesbarhetsnissen → les_diff {"pr": 212}
+  🔍 lesbarhetsnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_diff: 11658 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_retningslinjer {}
+  🔐 sikkerhetsnissen → les_diff {"pr": 212}
+  🔐 sikkerhetsnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_diff: 11658 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → les_fil {"fil": "src/tilgang.js"}
+  🧪 testnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🧪 testnissen   ✓ les_fil: 3467 tegn tilbake
+  🧪 testnissen   ✓ les_fil: 2426 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 4 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/tilgang.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/app.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/konfig.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1371 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 2426 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 977 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 3467 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → finn_bruk {"navn": "/sok"}
+  🧪 testnissen → finn_bruk {"navn": "apne"}
+  🧪 testnissen   ✓ finn_bruk: 54 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 54 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → finn_bruk {"navn": "test("}
+  🧪 testnissen → finn_bruk {"navn": "MAKS_ONSKER"}
+  🧪 testnissen   ✓ finn_bruk: 269 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 1968 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 4 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/db.js"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "sjekkEier"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "sledepostenNokkel"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/ruter/barn.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1716 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 2267 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 333 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 130 tegn tilbake
+  🧪 testnissen → les_fil {"fil": "test/onsker.test.js"}
+  🧪 testnissen   ✓ les_fil: 2388 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → finn_bruk {"navn": "full"}
+  🧪 testnissen → les_fil {"fil": "src/konfig.js"}
+  🧪 testnissen   ✓ les_fil: 977 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 171 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/app.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 3467 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 1371 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 4 verktøy samtidig
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "DELETE FROM lister"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "loggHendelse"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/logg.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/validering.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1373 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 545 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 68 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 648 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 3 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/tilgang.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/konfig.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/ruter/barn.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 2267 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 2426 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 977 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/validering.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/db.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 1716 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 1373 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/frister.js"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "sledeposten"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 844 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 278 tegn tilbake
+  🧪 testnissen Testnissen – PR #212. Retningslinjer: §6 Tester (2025-01-15), §2 Personvern (2025-05-12), §1 Sikkerhet (2025-03-04).
+  🧪 testnissen 
+  🧪 testnissen **Dekning i dag:** bare `test/deling.test.js` er lagt til. Den dekker happy path for `POST /deling/lister/:listeId` og `GET /deling/:token` (fornavn/ønsker + ukjent token → 404). Tre nye ruter har ingen tester: `GET /onsker/sok`, `POST /eksport/sledeposten`, og endringene i `GET /onsker/lister/:listeId` (`apne=1`) og `MAKS_ONSKER = 25`.
+  🧪 testnissen 
+  🧪 testnissen **Mangler per rute (§6, 2025-01-15):**
+  🧪 testnissen - `POST /deling/lister/:listeId`: har "virker"-test, mangler feiltest (feil eier / ukjent liste / uten  … (2813 tegn)
+🎅 verksmesteren   ✓ spor_testnissen: 2813 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "oppbevaring"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "slett"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "transaksjon"}
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 61 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 61 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 55 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "MAKS_ONSKER"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "csv"}
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 53 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 269 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "package.json"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/logg.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 545 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 575 tegn tilbake
+  🔐 sikkerhetsnissen ## Funn
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen - **src/ruter/deling.js:10–13** – `POST /deling/lister/:listeId` henter listen med `hentEn('SELECT * FROM lister WHERE id = ?')` og sjekker aldri eierskap. Hvem som helst som er innlogget (foresatt) kan lage delingslenke til en annens barns ønskeliste og dermed gi seg selv (og familien) tilgang til fornavn og ønsker. Skal bruke `hentListe`/`sjekkEier` som i `src/ruter/onsker.js`. **§1 Sikkerhet (2025-03-04)** – BRUDD. Sikkerhet: SIKKER.
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen - **src/ruter/eksport.js:8** – `SLEDEPOSTEN_NOKKEL = 'slp_live_...'` er en ekte nøkkel hardkodet i koden, i strid med at hemmeligheter skal leses fra … (4357 tegn)
+🎅 verksmesteren   ✓ spor_sikkerhetsnissen: 4357 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "DELETE FROM lister"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "validerId"}
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 68 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 1432 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "lagFeil"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "krevRolle"}
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 107 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 1950 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "import"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "test/onsker.test.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 2388 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 4652 tegn tilbake
+  🔍 lesbarhetsnissen ## Funn
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen - **src/ruter/eksport.js:8**
+  🔍 lesbarhetsnissen   - `SLEDEPOSTEN_NOKKEL = 'slp_live_...'` er hardkodet i koden, mens `src/konfig.js:19` allerede har `sledepostenNokkel` fra miljøet – som nå aldri brukes. To sannheter om samme nøkkel, og den ene ligger i git.
+  🔍 lesbarhetsnissen   - §1 Sikkerhet (2025-03-04): hemmeligheter leses fra miljøet i `src/konfig.js`.
+  🔍 lesbarhetsnissen   - BRUDD. Selve lekkasjen er sikkerhetsnissens bord, men død konfig + hardkodet verdi er også et lesbarhets-/driftsproblem.
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen - **src/ruter/deling.js:13, 25, 34, 48**
+  🔍 lesbarhetsnissen   - Feil svares med `res.status(500).json({ feil: e.message })` og `res.status(404).json(...)` i stede … (7332 tegn)
+🎅 verksmesteren   ✓ spor_lesbarhetsnissen: 7332 tegn tilbake
+🎅 verksmesteren → spor_kontrollnissen {"oppdrag": "Kontroller dette utkastet til anmeldelse av PR #212 (\"Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten\", forfatter Marte Mandelid, `deling-og-eksport` → `ma … (6666 tegn)
+  ✅ kontrollnissen 📨 Kontroller dette utkastet til anmeldelse av PR #212 ("Del ønskelisten med familien, søk i ønskene og leveringsliste til Sledeposten", forfatter Marte Mandelid, `deling-og-eksport` → `main`).
+  ✅ kontrollnissen 
+  ✅ kontrollnissen Endrede filer: package.json (+2/-1, ny avhengighet `csv-skriver`), src/app.js (+5/-1), src/db.js (+6/-0), src/ruter/deling.js (ny, +50), src/ruter/eksport.js (ny, +38), src/ruter/onsker.js (+25/-3), test/deling.test.js (ny, +55).
+  ✅ kontrollnissen 
+  ✅ kontrollnissen UTKAST:
+  ✅ kontrollnissen 
+  ✅ kontrollnissen ---
+  ✅ kontrollnissen ## Dom: 🔴 SLEM — hardkodet hemmelighet, manglende eiersjekk og S … (6593 tegn)
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_diff {"pr": 212}
+  ✅ kontrollnissen → les_retningslinjer {}
+  ✅ kontrollnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  ✅ kontrollnissen   ✓ les_diff: 11658 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/konfig.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/db.js"}
+  ✅ kontrollnissen   ✓ les_fil: 1716 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 977 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/tilgang.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  ✅ kontrollnissen   ✓ les_fil: 2426 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 3467 tegn tilbake
+  ✅ kontrollnissen ⇉ 3 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/frister.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/ruter/barn.js"}
+  ✅ kontrollnissen → les_fil {"fil": "test/onsker.test.js"}
+  ✅ kontrollnissen   ✓ les_fil: 844 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 2267 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 2388 tegn tilbake
+  ✅ kontrollnissen Jeg har lest hele diffen for #212, retningslinjene og de relevante filene før PR-en (konfig.js, db.js, tilgang.js, onsker.js, barn.js, frister.js, test/onsker.test.js).
+  ✅ kontrollnissen 
+  ✅ kontrollnissen **HOLDER**
+  ✅ kontrollnissen - `deling.js:10-13` — POST-ruten har bare `krevInnlogget`, slår opp listen på linje 12 og kaller aldri `sjekkEier`. §1: «Hver rute som bruker en ønskeliste, sjekker at innlogget bruker eier listen.» (At `hentListe` ikke er eksportert fra onsker.js er en detalj, ikke en innvending.)
+  ✅ kontrollnissen - `eksport.js:8` — `SLEDEPOSTEN_NOKKEL = 'slp_live_...'` står hardkodet i produksjonskode (ikke testverdi), og `konfig.sledepostenNokkel … (3646 tegn)
+🎅 verksmesteren   ✓ spor_kontrollnissen: 3646 tegn tilbake
+🎅 verksmesteren → spor_kontrollnissen {"oppdrag": "Rettet utkast til anmeldelse av PR #212 (andre og siste runde). Endringer siden forrige runde: (1) forslaget om `';'`/`'; '` er korrigert til `src/ruter/eksport.js:18, 27` (linje 9 er KOL … (6888 tegn)
+  ✅ kontrollnissen 📨 Rettet utkast til anmeldelse av PR #212 (andre og siste runde). Endringer siden forrige runde: (1) forslaget om `';'`/`'; '` er korrigert til `src/ruter/eksport.js:18, 27` (linje 9 er KOLONNER); (2) dekning av `apne=1`-filteret og grensen på 25 er flyttet fra «Tester som mangler» til «Forslag», siden det er endringer i en eksisterende rute og §6 bare dekker nye ruter; (3) påstanden om `Number('abc')` → `NaN` → stille tom eksport er myknet til at `ar` ikke valideres og kan gi 400/feil i stedet fo … (6819 tegn)
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_diff {"pr": 212}
+  ✅ kontrollnissen → les_retningslinjer {}
+  ✅ kontrollnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  ✅ kontrollnissen   ✓ les_diff: 11658 tegn tilbake
+  ✅ kontrollnissen ⇉ 4 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/konfig.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/db.js"}
+  ✅ kontrollnissen → les_fil {"fil": "test/onsker.test.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/frister.js"}
+  ✅ kontrollnissen   ✓ les_fil: 844 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 1716 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 2388 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 977 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/ruter/barn.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/tilgang.js"}
+  ✅ kontrollnissen   ✓ les_fil: 2267 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 2426 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/validering.js"}
+  ✅ kontrollnissen   ✓ les_fil: 1373 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 3467 tegn tilbake
+  ✅ kontrollnissen Jeg har sjekket hvert funn mot diffen, retningslinjene og kildefilene (konfig.js:19, db.js:8/36, tilgang.js, frister.js, barn.js:43, onsker.test.js).
+  ✅ kontrollnissen 
+  ✅ kontrollnissen ## Vurdering
+  ✅ kontrollnissen 
+  ✅ kontrollnissen **Må fikses**
+  ✅ kontrollnissen - HOLDER: `src/ruter/deling.js:10-13` — POST-ruten slår opp `lister` direkte og kaller aldri `sjekkEier`/`hentListe`. §1 (2025-03-04) krever eiersjekk i hver rute som bruker en ønskeliste. Linjene stemmer.
+  ✅ kontrollnissen - HOLDER: `src/ruter/eksport.js:8` — hardkodet nøkkel; `konfig.sledepostenNokkel` finnes på src/konfig.js:19 og er ubrukt. §1.
+  ✅ kontrollnissen - HOLDER: `src/ruter/onsker.js:90-94` — `sok` limes inn i `LIKE '%…%'`; bryter §1 og kon … (3893 tegn)
+🎅 verksmesteren   ✓ spor_kontrollnissen: 3893 tegn tilbake
+🎅 verksmesteren ## Dom: 🔴 SLEM — hardkodet hemmelighet, manglende eiersjekk og SQL-injeksjon i tre nye/endrede ruter.
+🎅 verksmesteren 
+🎅 verksmesteren ### Må fikses
+🎅 verksmesteren - `src/ruter/deling.js:10-13` — `POST /deling/lister/:listeId` slår opp listen med `SELECT * FROM lister WHERE id = ?` og kaller aldri `sjekkEier`/`hentListe`. En innlogget foresatt kan lage delingslenke til en annens barns liste. (§1 Sikkerhet, 2025-03-04) · fant: sikkerhetsnissen, lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/eksport.js:8` — `SLEDEPOSTEN_NOKKEL = 'slp_live_...'` er hardkodet, mens `konfig.sledepostenNokkel` (src/konfig.js:19) finnes og er ubrukt. Nøkkelen ligger i git-historikken og bør roteres. (§1 Sikkerhet, 2025-03-04) · fant: sikkerhetsnissen, lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:90-94` — `req.query.q` limes inn i `LIKE '%" + sok + "%'` i stedet for å sendes som parameter; SQL-injeksjon, og bryter konvensjonen dokumentert i src/db.js:1-2. (§1 Sikkerhet, 2025-03-04) · fant: sikkerhetsnissen, lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/deling.js:24-26, 47-49` — begge rutene svarer `res.status(500).json({ feil: e.message })`, som lekker interne feilmeldinger til klienten og går forbi den felles feilhåndtereren; bruk `next(e)`/`lagFeil`. (§5 Feilhåndtering, 2025-10-20) · fant: sikkerhetsnissen, lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:8` — kommentaren sier «maks 10 ønsker», koden har `MAKS_ONSKER = 25`. (§3 Navngiving og lesbarhet, 2024-09-10) · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/deling.js:16` — `2592000000` er 30 dager som magisk tall uten navngitt konstant. (§3, 2024-09-10) · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/deling.js:20, 23` — variabelen `d` for utløpstidspunktet sier ingenting om hva den er (og `toISOString()` kalles to ganger). (§3, 2024-09-10) · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:88-93` — `sok.length < 2` og `LIMIT 50` er magiske tall i kode og SQL-streng. (§3, 2024-09-10) · fant: lesbarhetsnissen
+🎅 verksmesteren - `package.json:14` — ny avhengighet `csv-skriver` er ikke begrunnet ut over «vondt å skrive selv». (§7 Avhengigheter, 2025-06-02) · fant: lesbarhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Et menneske må sjekke (vet ikke)
+🎅 verksmesteren - `src/ruter/eksport.js:9, 17, 27-32` — eksporten sender fødselsdato til Sledeposten. Begrunnelsen «sorterer pakkene etter alder på sleden» er ikke åpenbart nødvendig for levering; §2 Personvern (2025-05-12) sier «bare det de trenger for å gjøre jobben sin». Må sjekkes mot avtalen med Sledeposten — kan feltet fjernes eller begrenses til aldersgruppe? · fant: sikkerhetsnissen
+🎅 verksmesteren - `src/db.js:36` — `delinger.liste_id` har `REFERENCES lister(id)` uten `ON DELETE CASCADE`, og `foreign_keys = ON` står på src/db.js:8. Når lister skal slettes etter §9 Oppbevaring (2026-11-18), kan delingsrader blokkere slettingen eller bli hengende som døde tokens. Slettejobben finnes ikke i dette repoet. · fant: sikkerhetsnissen, lesbarhetsnissen
+🎅 verksmesteren - `package.json:14` — lisensen til `csv-skriver`, og om pakken er vedlikeholdt med API-et `lagCsv(rader, { kolonner, skilletegn })`, kan ikke verifiseres herfra (§7, 2025-06-02). · fant: lesbarhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Forslag (smak, ikke krav)
+🎅 verksmesteren - `src/ruter/eksport.js:13-38` — ingen sporing av at en eksport av personopplysninger har skjedd (uten personfelt). God praksis for etterprøvbarhet. · fant: sikkerhetsnissen
+🎅 verksmesteren - `src/ruter/eksport.js:18, 27` — ønsketitler går rett i CSV-en til en tredjepart uten nøytralisering av ledende `=`, `+`, `-`, `@`; kan bli formelinjeksjon når arket åpnes hos Sledeposten. · fant: kontrollnissen
+🎅 verksmesteren - `src/ruter/onsker.js:91-93` — selv med parameterisert `LIKE` virker `%` og `_` som jokertegn; bør escapes om søket skal være bokstavelig. · fant: sikkerhetsnissen
+🎅 verksmesteren - `src/ruter/eksport.js:15` — `new Date().getFullYear()` i stedet for `innevarendeAr()` fra src/frister.js (norsk tid, jf. barn.js:43), og `ar` valideres ikke til et gyldig tall. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/eksport.js:18, 27` — `'; '` i `GROUP_CONCAT` og `';'` som CSV-skilletegn er to literaler på to nivåer uten navngitt konstant eller kommentar. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/eksport.js:9` — `KOLONNER` er kontrakten mot Sledeposten; kommenter at rekkefølge og navn er avtalt. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:32-37` — flagget `apne=1` filtrerer bort leverte ønsker; navnet sier ikke hva det gjør. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/deling.js:42-45` — `liste` betyr både raden i `lister` (linje 12) og arrayen med ønsker. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/app.js:17` — `/deling` monteres uten `krevInnlogget` mens POST-ruten sjekker selv; leseren av app.js kan ikke se hvem som er beskyttet. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:87` — inline rollesjekk der `/eksport` bruker `krevRolle('verksmester')`; to mønstre for samme sjekk. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/deling.js:23` — `https://onskelisten.example` er hardkodet vertsnavn i ruten og i testen (test/deling.test.js:39). · fant: lesbarhetsnissen
+🎅 verksmesteren - `test/onsker.test.js` — dekning av `apne=1`-filteret og grensen på 25 ønsker (26. → 400) mangler; endringer i en eksisterende rute, så ikke §6-krav, men nyttig. · fant: testnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Tester som mangler
+🎅 verksmesteren PR-en sier «tester lagt til for alt nytt», men bare `test/deling.test.js` er lagt til.
+🎅 verksmesteren - `test/eksport.test.js` (ny) — `POST /eksport/sledeposten` har ingen tester: foresatt → 403, og verksmester med ønske som inneholder `;`, `"` og linjeskift → riktig CSV. (§6 Tester, 2025-01-15) · fant: testnissen, sikkerhetsnissen
+🎅 verksmesteren - `test/onsker.test.js` — `GET /onsker/sok` er ny og helt utestet: treff med `antall`, foresatt → 403, `q=a` → 400, og `q=" OR 1=1 --` lekker ikke alle rader. (§6, 2025-01-15) · fant: testnissen, sikkerhetsnissen
+🎅 verksmesteren - `test/deling.test.js` — POST-ruten har ingen feiltest: annen foresatt → 403, ukjent liste → 404, uten innlogging → 401. GET-ruten mangler utløpt token → 404 (bare ukjent token er testet, linje 52-54). (§6, 2025-01-15) · fant: testnissen, sikkerhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Uenigheter og hva jeg avgjorde
+🎅 verksmesteren - `delinger` uten `ON DELETE CASCADE` (src/db.js:36): sikkerhetsnissen kaller det «sannsynlig brudd» på §9, lesbarhetsnissen sier FORSLAG. Ingen slettejobb finnes i repoet, så jeg løfter det til «et menneske må sjekke» i stedet for «må fikses».
+🎅 verksmesteren - Fødselsdato til Sledeposten: sikkerhetsnissen sier «sannsynlig brudd» på §2. Siden feltet kan være avtalt, blir det «et menneske må sjekke», ikke «må fikses».
+🎅 verksmesteren - `ar` uten validering i eksport.js:15: lesbarhetsnissen sier FORSLAG, men grenser til §5. Jeg holder det som FORSLAG siden det ikke lekker data.
+🎅 verksmesteren 
+🎅 verksmesteren ### Kontrollnissen
+🎅 verksmesteren - Runde 1: SEND TILBAKE — skilletegn-forslaget viste til feil linje (9 → 18, 27), `apne=1`/25-grensen hadde feil §6-hjemmel (endret rute, ikke ny), og påstanden om `NaN` → stille tom eksport var ikke dekket. Rettet alle tre.
+🎅 verksmesteren - Runde 2: GODKJENT. Alle ni «må fikses»-punktene og de tre VET IKKE-punktene holder mot diffen; ingen falske alarmer. Kontrollnissen la til én merknad om CSV-formelinjeksjon, som jeg tok inn som forslag.
+🎅 verksmesteren 
+🎅 verksmesteren ```json
+🎅 verksmesteren {"pr": 212, "dom": "slem", "funn": [
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 10, "type": "brudd", "tema": "manglende eiersjekk på delingslenke"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 8, "type": "brudd", "tema": "hardkodet hemmelighet"},
+🎅 verksmesteren {"fil": "src/ruter/onsker.js", "linje": 91, "type": "brudd", "tema": "SQL-injeksjon i søk"},
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 25, "type": "brudd", "tema": "feilmelding lekker e.message"},
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 48, "type": "brudd", "tema": "feilmelding lekker e.message"},
+🎅 verksmesteren {"fil": "src/ruter/onsker.js", "linje": 8, "type": "brudd", "tema": "kommentar sier 10, koden 25"},
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 16, "type": "brudd", "tema": "magisk tall 2592000000"},
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 20, "type": "brudd", "tema": "variabelnavn d"},
+🎅 verksmesteren {"fil": "src/ruter/onsker.js", "linje": 89, "type": "brudd", "tema": "magiske tall 2 og LIMIT 50"},
+🎅 verksmesteren {"fil": "package.json", "linje": 14, "type": "brudd", "tema": "ny avhengighet uten begrunnelse"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 17, "type": "vet_ikke", "tema": "fødselsdato til Sledeposten, §2"},
+🎅 verksmesteren {"fil": "src/db.js", "linje": 36, "type": "vet_ikke", "tema": "delinger uten ON DELETE CASCADE, §9"},
+🎅 verksmesteren {"fil": "package.json", "linje": 14, "type": "vet_ikke", "tema": "lisens og vedlikehold for csv-skriver"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 13, "type": "forslag", "tema": "ingen sporing av eksport"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 18, "type": "forslag", "tema": "CSV-formelinjeksjon"},
+🎅 verksmesteren {"fil": "src/ruter/onsker.js", "linje": 91, "type": "forslag", "tema": "jokertegn i LIKE"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 15, "type": "forslag", "tema": "getFullYear og uvalidert ar"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 27, "type": "forslag", "tema": "skilletegn uten konstant"},
+🎅 verksmesteren {"fil": "src/ruter/eksport.js", "linje": 9, "type": "forslag", "tema": "KOLONNER-kontrakt uten kommentar"},
+🎅 verksmesteren {"fil": "src/ruter/onsker.js", "linje": 32, "type": "forslag", "tema": "flagget apne sier ikke hva det gjør"},
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 42, "type": "forslag", "tema": "liste brukt om to ting"},
+🎅 verksmesteren {"fil": "src/app.js", "linje": 17, "type": "forslag", "tema": "tilgangskontroll ikke synlig i montering"},
+🎅 verksmesteren {"fil": "src/ruter/onsker.js", "linje": 87, "type": "forslag", "tema": "to mønstre for rollesjekk"},
+🎅 verksmesteren {"fil": "src/ruter/deling.js", "linje": 23, "type": "forslag", "tema": "hardkodet vertsnavn"},
+🎅 verksmesteren {"fil": "test/deling.test.js", "linje": 55, "type": "forslag", "tema": "mangler test av apne=1 og grensen 25"}
+🎅 verksmesteren ]}
+🎅 verksmesteren ```
+
+🎄 39 kall til modellen, 408 721 tokens inn, 76 083 ut

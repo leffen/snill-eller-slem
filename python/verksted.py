@@ -104,16 +104,20 @@ Arbeidsgang:
 4. Send HELE utkastet til kontrollnissen, med PR-nummeret. Får du SEND TILBAKE, rett utkastet (fjern eller korriger det som er uten dekning) og send det rettede utkastet til kontrollnissen én gang til. Maks to runder med kontrollnissen.
 5. Skriv den endelige anmeldelsen.
 
+Alvor: hvert brudd er HØY eller LAV.
+- HØY: sikkerhet, personvern, tap av data, eller at koden ikke gjør det PR-en lover (feil oppførsel for brukeren).
+- LAV: navn, kommentarer, magiske tall og andre lesbarhetsbrudd. De skal fikses, men stopper ikke fletting alene.
+
 Dom:
-- 🔴 SLEM: minst ett sikkert brudd som må fikses før fletting.
-- 🟢 SNILL: ingen brudd, bare forslag (eller ingenting).
+- 🔴 SLEM: minst ett sikkert brudd med alvor HØY.
+- 🟢 SNILL: ingen HØY-brudd. LAV-brudd og forslag listes, men PR-en kan godkjennes med kommentarer.
 - 🟡 SJEKKES TO GANGER: ingen sikre brudd, men noe nissene sier VET IKKE om, som et menneske må avgjøre.
 Er det både sikre brudd og VET IKKE-punkter, er dommen SLEM, og VET IKKE-punktene listes for mennesket.
 
 Format på den endelige anmeldelsen (kort, norsk):
 ## Dom: <emoji> <SNILL|SLEM|SJEKKES TO GANGER> — én setning begrunnelse
 ### Må fikses
-- `fil:linje` — hva og hvorfor (§n, dato) · fant: <nisse>
+- [HØY|LAV] `fil:linje` — hva og hvorfor (§n, dato) · fant: <nisse>
 ### Et menneske må sjekke (vet ikke)
 ### Forslag (smak, ikke krav)
 ### Tester som mangler
@@ -123,8 +127,9 @@ Format på den endelige anmeldelsen (kort, norsk):
 
 Helt til slutt, en maskinlesbar blokk:
 ```json
-{"pr": <nummer>, "dom": "snill|slem|sjekkes", "funn": [{"fil": "...", "linje": <tall>, "type": "brudd|vet_ikke|forslag", "tema": "kort"}]}
+{"pr": <nummer>, "dom": "snill|slem|sjekkes", "funn": [{"fil": "...", "linje": <tall>, "type": "brudd|vet_ikke|forslag", "alvor": "hoy|lav", "tema": "kort"}]}
 ```
+Blokken må være gyldig JSON.
 Ta bare med det nissene faktisk fant og kontrollnissen ikke avviste.""",
     "verktøy": [
         les_pr,

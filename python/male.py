@@ -36,13 +36,26 @@ def kjør(pr):
 
 
 def hent_json(tekst):
-    blokker = re.findall(r"```json\s*(\{.*?\})\s*```", tekst, re.S)
+    """Henter JSON-blokken verksmesteren skriver til slutt. Loggen har navnet til
+    agenten foran hver linje, og modellen skriver iblant litt ugyldig JSON, så
+    vi faller tilbake til å plukke ut hvert funn for seg."""
+    rent = "\n".join(re.sub(r"^\s*🎅 verksmesteren ?", "", l) for l in tekst.splitlines())
+    blokker = re.findall(r"```json\s*(\{.*?\})\s*```", rent, re.S)
     if not blokker:
         return None
+    blokk = blokker[-1]
     try:
-        return json.loads(blokker[-1])
+        return json.loads(blokk)
     except json.JSONDecodeError:
-        return None
+        dom = re.search(r'"dom"\s*:\s*"(\w+)"', blokk)
+        funn = []
+        for f in re.findall(r'\{[^{}]*"fil"[^{}]*\}', blokk):
+            try:
+                funn.append(json.loads(f))
+            except json.JSONDecodeError:
+                m = {k: re.search(rf'"{k}"\s*:\s*"?([^",}}\]]+)', f) for k in ("fil", "linje", "type", "tema")}
+                funn.append({k: (v.group(1) if v else "") for k, v in m.items()})
+        return {"dom": dom.group(1) if dom else "?", "funn": funn}
 
 
 def nær(funn, fil, fra, til):

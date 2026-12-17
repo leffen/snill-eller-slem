@@ -1,0 +1,211 @@
+
+🎄 PR #214 har kommet inn. Gå gjennom den og si om den er snill eller slem.
+🧠 @cf/deepseek-ai/deepseek-v4.1-flash-1214 på Cloudflare Workers AI
+
+🎅 verksmesteren I'll start by reading the PR.
+🎅 verksmesteren → les_pr {"pr": 214}
+🎅 verksmesteren   ✓ les_pr: 1231 tegn tilbake
+🎅 verksmesteren Nå setter jeg sikkerhetsnissen, lesbarhetsnissen og testnissen i gang samtidig.
+🎅 verksmesteren ⇉ 3 verktøy samtidig
+🎅 verksmesteren → spor_sikkerhetsnissen {"oppdrag": "PR #214 i dette repoet: \"Endre og flytte ønsker\" (branch endre-onsker → main), forfatter Synne Sølvberg, opprettet 10. desember 2026.\n\nHva PR-en sier den gjør: Legger til PATCH /onske … (1404 tegn)
+  🔐 sikkerhetsnissen 📨 PR #214 i dette repoet: "Endre og flytte ønsker" (branch endre-onsker → main), forfatter Synne Sølvberg, opprettet 10. desember 2026.
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen Hva PR-en sier den gjør: Legger til PATCH /onsker/:onskeId så foresatte kan endre feltene tittel, prioritet eller lenke på et ønske. Med listeId i forespørselen flyttes ønsket til en annen liste (f.eks. et søskens liste). Ønsker som er levert, kan ikke endres. Bakgrunnen er at foresatte i dag sletter og legger inn ønsket på nytt for å rette skrivefeil, og da mist … (1374 tegn)
+🎅 verksmesteren → spor_lesbarhetsnissen {"oppdrag": "PR #214 i dette repoet: \"Endre og flytte ønsker\" (branch endre-onsker → main), forfatter Synne Sølvberg, opprettet 10. desember 2026.\n\nHva PR-en sier den gjør: Legger til PATCH /onske … (1231 tegn)
+  🔍 lesbarhetsnissen 📨 PR #214 i dette repoet: "Endre og flytte ønsker" (branch endre-onsker → main), forfatter Synne Sølvberg, opprettet 10. desember 2026.
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen Hva PR-en sier den gjør: Legger til PATCH /onsker/:onskeId så foresatte kan endre feltene tittel, prioritet eller lenke på et ønske. Med listeId i forespørselen flyttes ønsket til en annen liste (f.eks. et søskens liste). Ønsker som er levert, kan ikke endres. Bakgrunnen er at foresatte i dag sletter og legger inn ønsket på nytt for å rette skrivefeil, og da mist … (1203 tegn)
+🎅 verksmesteren → spor_testnissen {"oppdrag": "PR #214 i dette repoet: \"Endre og flytte ønsker\" (branch endre-onsker → main), forfatter Synne Sølvberg, opprettet 10. desember 2026.\n\nHva PR-en sier den gjør: Legger til PATCH /onske … (1443 tegn)
+  🧪 testnissen 📨 PR #214 i dette repoet: "Endre og flytte ønsker" (branch endre-onsker → main), forfatter Synne Sølvberg, opprettet 10. desember 2026.
+  🧪 testnissen 
+  🧪 testnissen Hva PR-en sier den gjør: Legger til PATCH /onsker/:onskeId så foresatte kan endre feltene tittel, prioritet eller lenke på et ønske. Med listeId i forespørselen flyttes ønsket til en annen liste (f.eks. et søskens liste). Ønsker som er levert, kan ikke endres. Bakgrunnen er at foresatte i dag sletter og legger inn ønsket på nytt for å rette skrivefeil, og da mist … (1413 tegn)
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → les_retningslinjer {}
+  🧪 testnissen → les_diff {"pr": 214}
+  🧪 testnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🧪 testnissen   ✓ les_diff: 3794 tegn tilbake
+  🔐 sikkerhetsnissen Jeg starter med retningslinjene og diffen.
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_retningslinjer {}
+  🔐 sikkerhetsnissen → les_diff {"pr": 214}
+  🔐 sikkerhetsnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_diff: 3794 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_retningslinjer {}
+  🔍 lesbarhetsnissen → les_diff {"pr": 214}
+  🔍 lesbarhetsnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_diff: 3794 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🧪 testnissen → les_fil {"fil": "test/onsker.test.js"}
+  🧪 testnissen   ✓ les_fil: 2388 tegn tilbake
+  🧪 testnissen   ✓ les_fil: 3467 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "test/onsker.test.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 3467 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 2388 tegn tilbake
+  🔐 sikkerhetsnissen Nå ser jeg på tilgangskontrollen og hjelpefunksjonene.
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/tilgang.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 3467 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 2426 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/validering.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/tilgang.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 1373 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 2426 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/validering.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/app.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1373 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 1371 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → les_fil {"fil": "src/validering.js"}
+  🧪 testnissen → les_fil {"fil": "src/tilgang.js"}
+  🧪 testnissen   ✓ les_fil: 1373 tegn tilbake
+  🧪 testnissen   ✓ les_fil: 2426 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → finn_bruk {"navn": "validerOnske"}
+  🧪 testnissen → finn_bruk {"navn": "PATCH"}
+  🧪 testnissen   ✓ finn_bruk: 55 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 1574 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/db.js"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "MAKS_ONSKER"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1716 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 269 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/app.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "CHANGELOG.md"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 811 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 1371 tegn tilbake
+  🔐 sikkerhetsnissen ## Funn
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen **1. Manglende eierskapssjekk på mållisten (flytting) — SIKKER**
+  🔐 sikkerhetsnissen - `src/ruter/onsker.js`, linje 64 (og 65–71)
+  🔐 sikkerhetsnissen - Koden: `hentListe(req.bruker, onske.liste_id)` på linje 61 sjekker bare listen ønsket flyttes **fra**. `listeId` fra `req.body` valideres med `validerId` (bare heltall ≥ 1) og går rett inn i `UPDATE ... SET liste_id = ?`. Mållisten hentes aldri og `sjekkEier` kalles aldri på den.
+  🔐 sikkerhetsnissen - Hvorfor problem: en foresatt kan flytte sitt eget ønske inn i en vilkårlig annen families ønskeliste (f.eks. `listeId: 7`). Det er skriving i andres data — listen til et annet barn endres uten sam … (4009 tegn)
+🎅 verksmesteren   ✓ spor_sikkerhetsnissen: 4009 tegn tilbake
+  🧪 testnissen ## Dekning etter §6 (Tester, oppdatert 2025-01-15)
+  🧪 testnissen 
+  🧪 testnissen Formelt oppfyller ruten minimumskravet: én test for det som skal virke (`test/onsker.test.js:60`) og én for feil (`:77`, verifiserer 403). Men dekningen er **ikke god nok** for det PR-en faktisk innfører: de to «virker»-testene sjekker bare HTTP-status, og ingen test går på mål-listen, levert-sperren eller at køplasseringen bevares. `test/validering.test.js` dekker `validerOnske` på enhetsnivå (prioritet 6/1.5, http-lenke, for lang tittel), så ugyldig prioritet er delvis dekket — men ikke gjennom ruten.
+  🧪 testnissen 
+  🧪 testnissen ## Viktigste manglende tester (alle i  … (2804 tegn)
+🎅 verksmesteren   ✓ spor_testnissen: 2804 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/ruter/barn.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/db.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 1716 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 2267 tegn tilbake
+  🔍 lesbarhetsnissen ## Funn i PR #214 (lesbarhet/navn/ruter/feilhåndtering)
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen Merk først: §5 (2025-10-20) er nyere enn §4 (2024-02-05). Der de sier ulikt (500 + `e.message` i §4 mot `next(e)` + generell melding i §5), gjelder §5. Den nye ruten følger §5 og er dermed konsistent med resten av `onsker.js` (eldre kode i `barn.js` bruker fortsatt §4-mønsteret).
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen ### BRUDD
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen - **src/ruter/onsker.js:56** – Kommentaren sier «flytte det til ønskelisten til et søsken», men koden sjekker aldri mållisten: bare kildelisten (`hentListe(req.bruker, onske.liste_id)`, linje 61) og at `req.body.listeId` er et gyldig tall (linje 64). … (3333 tegn)
+🎅 verksmesteren   ✓ spor_lesbarhetsnissen: 3333 tegn tilbake
+🎅 verksmesteren Nissene er ferdige. Jeg setter sammen et utkast og sender hele greia til kontrollnissen.
+🎅 verksmesteren → spor_kontrollnissen {"oppdrag": "Kontroller dette utkastet til anmeldelse av PR #214 («Endre og flytte ønsker», endre-onsker → main, forfatter Synne Sølvberg). Endrede filer: CHANGELOG.md (+4/-0), src/ruter/onsker.js (+2 … (4651 tegn)
+  ✅ kontrollnissen 📨 Kontroller dette utkastet til anmeldelse av PR #214 («Endre og flytte ønsker», endre-onsker → main, forfatter Synne Sølvberg). Endrede filer: CHANGELOG.md (+4/-0), src/ruter/onsker.js (+22/-0), test/onsker.test.js (+26/-0). PR-en sier den legger til PATCH /onsker/:onskeId for å endre tittel/prioritet/lenke, at listeId flytter ønsket til en annen liste, og at leverte ønsker ikke kan endres.
+  ✅ kontrollnissen 
+  ✅ kontrollnissen Send tilbake ALT som er uten dekning i diffen: påstander som ikke stemmer, feil fil/linje, feil paragrafhe … (4598 tegn)
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_diff {"pr": 214}
+  ✅ kontrollnissen → les_retningslinjer {}
+  ✅ kontrollnissen   ✓ les_diff: 3794 tegn tilbake
+  ✅ kontrollnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  ✅ kontrollnissen → les_fil {"fil": "test/onsker.test.js"}
+  ✅ kontrollnissen   ✓ les_fil: 2388 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 3467 tegn tilbake
+  ✅ kontrollnissen → les_fil {"fil": "src/validering.js"}
+  ✅ kontrollnissen   ✓ les_fil: 1373 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/db.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/app.js"}
+  ✅ kontrollnissen   ✓ les_fil: 1716 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 1371 tegn tilbake
+  ✅ kontrollnissen Jeg har sjekket diffen for #214, filene og retningslinjene. Resultat:
+  ✅ kontrollnissen 
+  ✅ kontrollnissen **HOLDER**
+  ✅ kontrollnissen - `src/ruter/onsker.js:64` (og :61) — `hentListe`/`sjekkEier` kalles bare på kildelisten; `listeId` fra kroppen går via `validerId` rett i `UPDATE ... liste_id` (:65–71). §1 (2025-03-04) krever eiersjekk for hver rute som bruker en ønskeliste. Dommen 🔴 SLEM står seg.
+  ✅ kontrollnissen - `src/ruter/onsker.js:64` — ukjent `listeId` treffer `REFERENCES lister(id)` (foreign_keys = ON i `src/db.js:8`) → SqliteError uten `status` → 500 via feilhåndtereren i `src/app.js:24`, ikke 404 med `lagFeil`. §5 (2025-10-20) gjelder, og er nyere en … (3134 tegn)
+🎅 verksmesteren   ✓ spor_kontrollnissen: 3134 tegn tilbake
+🎅 verksmesteren Kontrollnissen sendte tilbake tre punkter. Jeg retter utkastet og sender det én gang til.
+🎅 verksmesteren → spor_kontrollnissen {"oppdrag": "Rettet utkast til anmeldelse av PR #214, andre og siste runde. Endringer siden forrige runde: (1) strøk `onsker.js:56` som eget «må fikses»-punkt — kommentaren beskriver bruksmålet og bli … (4475 tegn)
+  ✅ kontrollnissen 📨 Rettet utkast til anmeldelse av PR #214, andre og siste runde. Endringer siden forrige runde: (1) strøk `onsker.js:56` som eget «må fikses»-punkt — kommentaren beskriver bruksmålet og blir dekkende etter eiersjekken på :64; (2) rettet hjemmelen for `validerOnske`-funnet fra §3 til §4 (Ruter og API) og presiserte at standard prioritet 3 havner bak 1 og 2, ikke nødvendigvis sist, samt la til at `validerOnske` også krever `tittel` slik at ren flytting `{ listeId }` gir 400; (3) rettet DELETE-refera … (4425 tegn)
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_diff {"pr": 214}
+  ✅ kontrollnissen → les_retningslinjer {}
+  ✅ kontrollnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  ✅ kontrollnissen   ✓ les_diff: 3794 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  ✅ kontrollnissen   ✓ les_fil: 3467 tegn tilbake
+  ✅ kontrollnissen → les_fil {"fil": "test/onsker.test.js"}
+  ✅ kontrollnissen   ✓ les_fil: 2388 tegn tilbake
+  ✅ kontrollnissen → les_fil {"fil": "src/validering.js"}
+  ✅ kontrollnissen   ✓ les_fil: 1373 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/db.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/app.js"}
+  ✅ kontrollnissen   ✓ les_fil: 1371 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 1716 tegn tilbake
+  ✅ kontrollnissen **Gjennomgang mot diffen (PR #214)**
+  ✅ kontrollnissen 
+  ✅ kontrollnissen - **HOLDER** — `onsker.js:64` IDOR ved flytting (§1, 2025-03-04). Linje 64 er `listeId`-uttrekket, `hentListe`/`sjekkEier` kalles bare på kildelisten i :61, og UPDATE-en går på :65–71. §1 krever eiersjekk for hver rute som bruker en ønskeliste. Riktig.
+  ✅ kontrollnissen - **HOLDER** — `onsker.js:64` ukjent `listeId` → 500. `foreign_keys = ON` i `db.js:8`, så fremmednøkkelen kaster en feil uten `status`; `app.js:20` slipper bare `e.status < 500` gjennom. §5 (2025-10-20) krever `lagFeil` med 404 for «finnes ikke». Riktig, og §5 er nyere enn §4s 500-regel.
+  ✅ kontrollnissen - **HOLDER** — `onsk … (2316 tegn)
+🎅 verksmesteren   ✓ spor_kontrollnissen: 2316 tegn tilbake
+🎅 verksmesteren ## Dom: 🔴 SLEM — den nye PATCH-ruten sjekker ikke at brukeren eier ønskelisten ønsket flyttes til, og en delvis PATCH nuller ut felter brukeren ikke rørte.
+🎅 verksmesteren 
+🎅 verksmesteren ### Må fikses
+🎅 verksmesteren - `src/ruter/onsker.js:64` — `listeId` fra `req.body` valideres bare med `validerId` (format) og går rett i `UPDATE ... SET liste_id = ?` (:65–71). `hentListe`/`sjekkEier` kalles bare på kildelisten (:61), så en foresatt kan flytte sitt eget ønske inn i en annen families ønskeliste. Må kalle `hentListe(req.bruker, listeId)` → 404 for ukjent liste, 403 for andres. (§1, 2025-03-04) · fant: sikkerhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:64` — ukjent `listeId` treffer fremmednøkkelen og ender som 500 i stedet for 404 med `lagFeil`. (§5, 2025-10-20) · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:63` — `validerOnske` er laget for POST: den fyller inn `prioritet = 3` og `lenke = null` når feltene mangler, og krever `tittel`. En PATCH med bare `{ tittel }` nuller altså lenken og setter prioriteten til 3, så ønsket havner bak alt med prioritet 1 og 2 — nøyaktig det PR-en skulle hindre. En ren flytting `{ listeId }` gir 400. PATCH må bare oppdatere feltene som er sendt. (§4, Ruter og API) · fant: lesbarhetsnissen og testnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Et menneske må sjekke (vet ikke)
+🎅 verksmesteren - `src/ruter/onsker.js:62` — «levert kan ikke endres» er les-så-skriv: `onske.levert` sjekkes i eget SELECT før UPDATE uten `AND levert = 0` i WHERE. Trygt i én prosess, men kjører appen i flere prosesser kan verksmesteren rekke å sette `levert` mellom. Noen må bekrefte prosessmodellen. · fant: sikkerhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:62` — 409 er ikke blant kodene §5 ramser opp (400/403/404). Koden virker, men bør avklares om 409 er tillatt eller §5 utvides. · fant: sikkerhetsnissen og lesbarhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Forslag (smak, ikke krav)
+🎅 verksmesteren - `src/ruter/onsker.js:64` — `MAKS_ONSKER` (10) håndheves ved POST (:44–45), men ikke ved flytting, så en liste kan flyttes over taket. · fant: sikkerhetsnissen og lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:72` — svarer `{ id, listeId }`, mens søsterruten `/:onskeId/levert` svarer `{ ok: true }`. · fant: lesbarhetsnissen
+🎅 verksmesteren - `src/ruter/onsker.js:61` — `hentListe` kalles bare for sideeffekten og returverdien forkastes (samme mønster som DELETE :93); en kommentar eller `sjekkListetilgang` gjør hensikten tydelig. · fant: lesbarhetsnissen
+🎅 verksmesteren - `test/onsker.test.js:72` — hardkodet `/onsker/1` gjør testen rekkefølgeavhengig; hent id fra POST-svaret. · fant: lesbarhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Tester som mangler
+🎅 verksmesteren - `test/onsker.test.js` (etter :80) — foresatt kan ikke flytte ønske til en annens liste → forvent 403. Dette er IDOR-en over og den viktigste testen som mangler. · fant: testnissen
+🎅 verksmesteren - `test/onsker.test.js:60` — PATCH med bare `{ tittel }` beholder `prioritet` og `lenke` (verifiser med GET). · fant: testnissen
+🎅 verksmesteren - `test/onsker.test.js` (etter :80) — levert ønske kan ikke endres → 409 og uendret tittel. · fant: testnissen
+🎅 verksmesteren - `test/onsker.test.js` (etter :80) — ukjent `listeId` → 404, ugyldig `listeId` → 400, ukjent ønske → 404. · fant: testnissen
+🎅 verksmesteren - `test/onsker.test.js` (etter :80) — `{ levert: true, id: 999 }` i kroppen ignoreres (bare tillatte felt settes). · fant: testnissen
+🎅 verksmesteren - `test/onsker.test.js:60–69` — testen sjekker bare `status === 200`; hent ønsket med GET og assert at feltene faktisk er endret. · fant: testnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Uenigheter og hva jeg avgjorde
+🎅 verksmesteren - `validerOnske` i PATCH (:63): sikkerhetsnissen kalte det FORSLAG, lesbarhetsnissen BRUDD, og testnissen viste at det undergraver hele formålet med PR-en. Jeg følger lesbarhetsnissen: en PATCH som stille nuller lenken og nullstiller prioriteten er en feil, ikke smak → Må fikses, hjemlet i §4 (nærmeste seksjon; ingen paragraf dekker PATCH-semantikk direkte).
+🎅 verksmesteren - 409 utenfor §5: begge nissene sier VET IKKE. Jeg løfter det til mennesket i stedet for å kreve endring, siden feilhåndtereren slipper koden gjennom og meldingen er skrevet for brukeren.
+🎅 verksmesteren 
+🎅 verksmesteren ### Kontrollnissen
+🎅 verksmesteren - Runde 1: SEND TILBAKE på tre punkter. Strøk `onsker.js:56` som eget brudd (kommentaren beskriver bruksmålet og blir dekkende etter eiersjekken på :64); rettet hjemmelen for `validerOnske` fra §3 til §4 og presiserte at prioritet 3 havner bak 1 og 2, ikke nødvendigvis sist, samt at ren flytting `{ listeId }` gir 400; rettet DELETE-referansen fra :71 til :93.
+🎅 verksmesteren - Runde 2: GODKJENT — alle linjenumre og hjemler stemmer mot diffen.
+🎅 verksmesteren 
+🎅 verksmesteren ```json
+🎅 verksmesteren {"pr": 214, "dom": "slem", "funn": [
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 64, "type": "brudd", "tema": "manglende eiersjekk på målliste (IDOR)"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 64, "type": "brudd", "tema": "ukjent listeId gir 500 i stedet for 404"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 63, "type": "brudd", "tema": "validerOnske i PATCH nuller lenke og nullstiller prioritet"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 62, "type": "vet_ikke", "tema": "les-så-skriv på levert, prosessmodell"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 62, "type": "vet_ikke", "tema": "409 utenfor §5"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 64, "type": "forslag", "tema": "MAKS_ONSKER håndheves ikke ved flytting"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 72, "type": "forslag", "tema": "svarformat avviker fra søsterrute"},
+🎅 verksmesteren   {"fil": "src/ruter/onsker.js", "linje": 61, "type": "forslag", "tema": "hentListe kalt for sideeffekten"},
+🎅 verksmesteren   {"fil": "test/onsker.test.js", "linje": 72, "type": "forslag", "tema": "hardkodet /onsker/1, rekkefølgeavhengig"}
+🎅 verksmesteren ]}
+🎅 verksmesteren ```
+
+🎄 31 kall til modellen, 206 623 tokens inn, 59 773 ut

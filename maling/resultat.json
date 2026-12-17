@@ -1,0 +1,89 @@
+[
+  {
+    "pr": "212",
+    "dom": "slem",
+    "riktig_dom": true,
+    "treff": [
+      "hemmelighet",
+      "sql-injeksjon",
+      "mangler-eiersjekk",
+      "lekker-feilmelding",
+      "magisk-tall",
+      "utdatert-kommentar",
+      "fodselsdato-tredjepart",
+      "lisens"
+    ],
+    "bom": [],
+    "falske": [
+      {
+        "fil": "src/ruter/deling.js",
+        "linje": 20,
+        "type": "brudd",
+        "tema": "variabelnavn d"
+      }
+    ]
+  },
+  {
+    "pr": "213",
+    "dom": "sjekkes",
+    "riktig_dom": false,
+    "treff": [],
+    "bom": [],
+    "falske": [
+      {
+        "fil": "src/db.js",
+        "linje": 1,
+        "type": "brudd",
+        "alvor": "lav",
+        "tema": "kommentar sier tre funksjoner, er fire"
+      },
+      {
+        "fil": "src/jobber/rydd-gamle-lister.js",
+        "linje": 15,
+        "type": "brudd",
+        "alvor": "lav",
+        "tema": "magisk tall for oppbevaringsgrense"
+      },
+      {
+        "fil": "src/jobber/rydd-gamle-lister.js",
+        "linje": 37,
+        "type": "brudd",
+        "alvor": "lav",
+        "tema": "logger mer enn antall, jf. §9"
+      },
+      {
+        "fil": "src/jobber/rydd-gamle-lister.js",
+        "linje": 11,
+        "type": "brudd",
+        "alvor": "lav",
+        "tema": "funksjonsnavn uten verb"
+      },
+      {
+        "fil": "src/db.js",
+        "linje": 49,
+        "type": "brudd",
+        "alvor": "lav",
+        "tema": "funksjonsnavn uten verb"
+      },
+      {
+        "fil": "test/rydding.test.js",
+        "linje": 15,
+        "type": "brudd",
+        "alvor": "lav",
+        "tema": "hjelpefunksjoner uten verb"
+      }
+    ]
+  },
+  {
+    "pr": "214",
+    "dom": "slem",
+    "riktig_dom": true,
+    "treff": [
+      "flytt-til-andres-liste",
+      "delvis-oppdatering",
+      "maks-onsker"
+    ],
+    "bom": [],
+    "falske": []
+  }
+]

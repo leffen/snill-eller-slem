@@ -1,0 +1,281 @@
+
+🎄 PR #213 har kommet inn. Gå gjennom den og si om den er snill eller slem.
+🧠 @cf/deepseek-ai/deepseek-v4.1-flash-1214 på Cloudflare Workers AI
+
+🎅 verksmesteren I'll start by reading the PR.
+🎅 verksmesteren → les_pr {"pr": 213}
+🎅 verksmesteren   ✓ les_pr: 1519 tegn tilbake
+🎅 verksmesteren Now I'll send all three nisses out at once.
+🎅 verksmesteren ⇉ 3 verktøy samtidig
+🎅 verksmesteren → spor_sikkerhetsnissen {"oppdrag": "PR #213 i dette repoet, \"Rydd bort gamle ønskelister\" (branch `rydd-gamle-lister` → `main`), forfatter Torbjørn Tindeland, opprettet 9. desember 2026.\n\nHva PR-en SIER den gjør (forfat … (1878 tegn)
+  🔐 sikkerhetsnissen 📨 PR #213 i dette repoet, "Rydd bort gamle ønskelister" (branch `rydd-gamle-lister` → `main`), forfatter Torbjørn Tindeland, opprettet 9. desember 2026.
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen Hva PR-en SIER den gjør (forfatterens påstand, ikke fasit):
+  🔐 sikkerhetsnissen - Ny jobb `src/jobber/rydd-gamle-lister.js` som sletter ønskelister eldre enn de to siste årene, sammen med ønskene på dem.
+  🔐 sikkerhetsnissen - Barn som da ikke har noen liste igjen, slettes også — med fødselsdato og adresse.
+  🔐 sikkerhetsnissen - `--provekjoring` viser hva som ville blitt slettet uten å slette noe.
+  🔐 sikkerhetsnissen - Ny `tr … (1843 tegn)
+🎅 verksmesteren → spor_lesbarhetsnissen {"oppdrag": "PR #213 i dette repoet, \"Rydd bort gamle ønskelister\" (branch `rydd-gamle-lister` → `main`), forfatter Torbjørn Tindeland, opprettet 9. desember 2026.\n\nHva PR-en SIER den gjør (forfat … (1521 tegn)
+  🔍 lesbarhetsnissen 📨 PR #213 i dette repoet, "Rydd bort gamle ønskelister" (branch `rydd-gamle-lister` → `main`), forfatter Torbjørn Tindeland, opprettet 9. desember 2026.
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen Hva PR-en SIER den gjør (forfatterens påstand, ikke fasit):
+  🔍 lesbarhetsnissen - Ny jobb `src/jobber/rydd-gamle-lister.js` som sletter ønskelister eldre enn de to siste årene, sammen med ønskene på dem.
+  🔍 lesbarhetsnissen - Barn som da ikke har noen liste igjen, slettes også — med fødselsdato og adresse.
+  🔍 lesbarhetsnissen - `--provekjoring` viser hva som ville blitt slettet uten å slette noe.
+  🔍 lesbarhetsnissen - Ny `tr … (1487 tegn)
+🎅 verksmesteren → spor_testnissen {"oppdrag": "PR #213 i dette repoet, \"Rydd bort gamle ønskelister\" (branch `rydd-gamle-lister` → `main`), forfatter Torbjørn Tindeland, opprettet 9. desember 2026.\n\nHva PR-en SIER den gjør (forfat … (1676 tegn)
+  🧪 testnissen 📨 PR #213 i dette repoet, "Rydd bort gamle ønskelister" (branch `rydd-gamle-lister` → `main`), forfatter Torbjørn Tindeland, opprettet 9. desember 2026.
+  🧪 testnissen 
+  🧪 testnissen Hva PR-en SIER den gjør (forfatterens påstand, ikke fasit):
+  🧪 testnissen - Ny jobb `src/jobber/rydd-gamle-lister.js` som sletter ønskelister eldre enn de to siste årene, sammen med ønskene på dem.
+  🧪 testnissen - Barn som da ikke har noen liste igjen, slettes også — med fødselsdato og adresse.
+  🧪 testnissen - `--provekjoring` viser hva som ville blitt slettet uten å slette noe.
+  🧪 testnissen - Ny `tr … (1640 tegn)
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → les_retningslinjer {}
+  🔍 lesbarhetsnissen → les_diff {"pr": 213}
+  🔍 lesbarhetsnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_diff: 6457 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_retningslinjer {}
+  🔐 sikkerhetsnissen → les_diff {"pr": 213}
+  🔐 sikkerhetsnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_diff: 6457 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → les_retningslinjer {}
+  🧪 testnissen → les_diff {"pr": 213}
+  🧪 testnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  🧪 testnissen   ✓ les_diff: 6457 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/frister.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/logg.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/db.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1716 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 545 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 844 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 3 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/frister.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 844 tegn tilbake
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/logg.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 545 tegn tilbake
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/db.js"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 1716 tegn tilbake
+  🧪 testnissen ⇉ 4 verktøy samtidig
+  🧪 testnissen → les_fil {"fil": "src/db.js"}
+  🧪 testnissen → les_fil {"fil": "src/frister.js"}
+  🧪 testnissen → les_fil {"fil": "src/logg.js"}
+  🧪 testnissen → finn_bruk {"navn": "transaksjon"}
+  🧪 testnissen   ✓ les_fil: 844 tegn tilbake
+  🧪 testnissen   ✓ les_fil: 545 tegn tilbake
+  🧪 testnissen   ✓ les_fil: 1716 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 61 tegn tilbake
+  🧪 testnissen ⇉ 3 verktøy samtidig
+  🧪 testnissen → finn_bruk {"navn": "ryddGamleLister"}
+  🧪 testnissen → finn_bruk {"navn": "innevarendeAr"}
+  🧪 testnissen → finn_bruk {"navn": "node:test"}
+  🧪 testnissen   ✓ finn_bruk: 65 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 358 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 573 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "CREATE TABLE"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "barn_id"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "loggHendelse"}
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 648 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 303 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 604 tegn tilbake
+  🧪 testnissen ⇉ 2 verktøy samtidig
+  🧪 testnissen → finn_bruk {"navn": "dagerTilJulaften"}
+  🧪 testnissen → les_fil {"fil": "test/barn.test.js"}
+  🧪 testnissen   ✓ les_fil: 2656 tegn tilbake
+  🧪 testnissen   ✓ finn_bruk: 124 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/ruter/barn.js"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/tilgang.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 2426 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 2267 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 4 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "planlegger"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "import.meta.url"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "jobber"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "provekjoring"}
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 307 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 274 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 768 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 62 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "TABLE"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/jobber/sikkerhetskopi.js"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "DELETE FROM"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1006 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 131 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 303 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 4 verktøy samtidig
+  🔍 lesbarhetsnissen → les_fil {"fil": "src/jobber/sikkerhetskopi.js"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "docs/drift.md"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "plassholder"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "transaksjon"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 1209 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ les_fil: 1006 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 61 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 61 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "token"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "slett"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "transaksjon"}
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 55 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 55 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 61 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/konfig.js"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "foresatt_id"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/ruter/onsker.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 977 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 3467 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 1086 tegn tilbake
+  🧪 testnissen ## Testdekning for PR #213 — §6 Tester (oppdatert 2025-01-15), sett mot §9 Oppbevaring (oppdatert 2026-11-18, nyest)
+  🧪 testnissen 
+  🧪 testnissen **Først, om §6 sitt virkeområde:** §6 sier «Hver ny **rute** …». PR-en legger ikke til noen rute — den legger til en jobb (`src/jobber/rydd-gamle-lister.js`), en db-funksjon (`src/db.js:49`) og en test. §6 utløses derfor ikke bokstavelig, og jeg finner ingen formelt BRUDD på §6. Det som mangler er dekning av den nye koden og av påstandene i PR-beskrivelsen.
+  🧪 testnissen 
+  🧪 testnissen **Dekket (verifisert i `test/rydding.test.js`):**
+  🧪 testnissen - Barn uten gjenværende liste slettes: linje 44 (`[2, 3]`, barn 1 borte … (4033 tegn)
+🎅 verksmesteren   ✓ spor_testnissen: 4033 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 3 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "behold"}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "innevarendeAr"}
+  🔍 lesbarhetsnissen → les_fil {"fil": "CHANGELOG.md"}
+  🔍 lesbarhetsnissen   ✓ les_fil: 811 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 573 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 327 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "INSERT INTO"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "SELECT"}
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 1186 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 857 tegn tilbake
+  🔍 lesbarhetsnissen ⇉ 2 verktøy samtidig
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "const barn = "}
+  🔍 lesbarhetsnissen → finn_bruk {"navn": "node:test"}
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 963 tegn tilbake
+  🔍 lesbarhetsnissen   ✓ finn_bruk: 358 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 3 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "package.json"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "oppbevaring"}
+  🔐 sikkerhetsnissen → finn_bruk {"navn": "jobber"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 575 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 768 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ finn_bruk: 61 tegn tilbake
+  🔐 sikkerhetsnissen ⇉ 2 verktøy samtidig
+  🔐 sikkerhetsnissen → les_fil {"fil": "docs/drift.md"}
+  🔐 sikkerhetsnissen → les_fil {"fil": "src/app.js"}
+  🔐 sikkerhetsnissen   ✓ les_fil: 1209 tegn tilbake
+  🔐 sikkerhetsnissen   ✓ les_fil: 1371 tegn tilbake
+  🔐 sikkerhetsnissen ## Funn
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen **Ingen HØY-funn.** Endringen ser ryddig ut på SQL, hemmeligheter, tilgang og logging. Det jeg har funnet er to LAV-punkter og ett «VET IKKE».
+  🔐 sikkerhetsnissen 
+  🔐 sikkerhetsnissen - **`src/jobber/rydd-gamle-lister.js:24` og `:32` — LAV — mulig «sletter for lite» etter §9 Oppbevaring (2026-11-18)**
+  🔐 sikkerhetsnissen   Betingelsen `id IN (barnIder) AND id NOT IN (SELECT barn_id FROM lister WHERE ar >= ?)` sletter bare barn som *mistet* en gammel liste i denne kjøringen. Barn som aldri har hatt noen liste (f.eks. registrert via `POST /barn` uten påfølgende liste) blir stående med navn, fødselsdato og adresse på ubestemt tid. Testen låser de … (3655 tegn)
+🎅 verksmesteren   ✓ spor_sikkerhetsnissen: 3655 tegn tilbake
+  🔍 lesbarhetsnissen ## Funnliste – PR #213
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen **BRUDD**
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen - **`src/db.js` linje 1–2** – LAV – Kommentaren sier «Alle spørringer går gjennom **de tre** funksjonene nederst», men etter at `transaksjon()` er lagt til er det fire eksporterte funksjoner nederst. Kommentaren stemmer ikke lenger med koden. §3 Navngiving og lesbarhet (2024-09-10): «En kommentar som ikke stemmer med koden, er verre enn ingen kommentar.» Sikkerhet: SIKKER.
+  🔍 lesbarhetsnissen 
+  🔍 lesbarhetsnissen - **`src/jobber/rydd-gamle-lister.js` linje 15** – LAV – `const forsteAr = innevarendeAr(na) - 1;` – hvor mange år som beholdes (2, jf. §9) er et magisk tall gjemt i en `- 1`, uten navngit … (4446 tegn)
+🎅 verksmesteren   ✓ spor_lesbarhetsnissen: 4446 tegn tilbake
+🎅 verksmesteren Nissene er tilbake. Jeg setter sammen utkastet og sender hele greia til kontroll.
+🎅 verksmesteren → spor_kontrollnissen {"oppdrag": "Kontroller dette utkastet til anmeldelse av PR #213 i dette repoet (\"Rydd bort gamle ønskelister\", branch `rydd-gamle-lister` → `main`, forfatter Torbjørn Tindeland, opprettet 9. desemb … (5556 tegn)
+  ✅ kontrollnissen 📨 Kontroller dette utkastet til anmeldelse av PR #213 i dette repoet ("Rydd bort gamle ønskelister", branch `rydd-gamle-lister` → `main`, forfatter Torbjørn Tindeland, opprettet 9. desember 2026).
+  ✅ kontrollnissen 
+  ✅ kontrollnissen Hva PR-en sier den gjør: ny nattlig jobb `src/jobber/rydd-gamle-lister.js` som sletter ønskelister eldre enn de to siste årene med ønskene på dem, og sletter barn som ikke har noen liste igjen (med fødselsdato og adresse). `--provekjoring` viser hva som ville blitt slettet uten å slette. Ny `transaksjon … (5496 tegn)
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_diff {"pr": 213}
+  ✅ kontrollnissen → les_retningslinjer {}
+  ✅ kontrollnissen   ✓ les_retningslinjer: 3833 tegn tilbake
+  ✅ kontrollnissen   ✓ les_diff: 6457 tegn tilbake
+  ✅ kontrollnissen ⇉ 4 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/db.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/frister.js"}
+  ✅ kontrollnissen → les_fil {"fil": "docs/drift.md"}
+  ✅ kontrollnissen → les_fil {"fil": "package.json"}
+  ✅ kontrollnissen   ✓ les_fil: 844 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 1716 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 1209 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 575 tegn tilbake
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "src/logg.js"}
+  ✅ kontrollnissen → les_fil {"fil": "test/frister.test.js"}
+  ✅ kontrollnissen   ✓ les_fil: 545 tegn tilbake
+  ✅ kontrollnissen   ✖ les_fil: Fant ikke «test/frister.test.js» (nye filer i PR-en finnes ikke her, se les_diff). Filene er: CHANGELOG.md, README.md, docs/drift.md, package.json, src/app.js, src/db.js, src/frister.js, src/jobber/sikkerhetskopi.js, src/konfig.js, src/logg.js, src/ruter/barn.js, src/ruter/onsker.js, src/tilgang.js, src/validering.js, test/barn.test.js, test/onsker.test.js, test/validering.test.js
+  ✅ kontrollnissen ⇉ 2 verktøy samtidig
+  ✅ kontrollnissen → les_fil {"fil": "test/barn.test.js"}
+  ✅ kontrollnissen → les_fil {"fil": "src/jobber/sikkerhetskopi.js"}
+  ✅ kontrollnissen   ✓ les_fil: 2656 tegn tilbake
+  ✅ kontrollnissen   ✓ les_fil: 1006 tegn tilbake
+  ✅ kontrollnissen Kontrollert mot diffen (PR #213), filene og retningslinjene (§1–§9, nyeste dato vinner).
+  ✅ kontrollnissen 
+  ✅ kontrollnissen **Må fikses**
+  ✅ kontrollnissen - HOLDER: `src/db.js:1-2` — kommentaren sier faktisk «de tre funksjonene nederst»; `transaksjon()` (linje 49) gjør dem fire. §3 (2024-09-10): kommentar som ikke stemmer med koden. Linjen stemmer med filen (diffen viser bare hunk 44–51).
+  ✅ kontrollnissen - HOLDER: `src/jobber/rydd-gamle-lister.js:15` — `const forsteAr = innevarendeAr(na) - 1;` står på linje 15. §3 om tall med betydning; grensetilfelle, men lovlig som LAV.
+  ✅ kontrollnissen - HOLDER: `src/jobber/rydd-gamle-lister.js:37` — linjen er `loggHendelse('rydding', resu … (3626 tegn)
+🎅 verksmesteren   ✓ spor_kontrollnissen: 3626 tegn tilbake
+🎅 verksmesteren Kontrollnissen svarte GODKJENT, med én merknad: påstanden om at 1 130 parametere nærmer seg SQLite sin grense er svakt begrunnet. Jeg justerer det forslaget i den endelige anmeldelsen.
+🎅 verksmesteren 
+🎅 verksmesteren ## Dom: 🟡 SJEKKES TO GANGER — ingen sikre HØY-brudd, men to spørsmål må et menneske avgjøre før jobben settes i nattlig drift
+🎅 verksmesteren 
+🎅 verksmesteren ### Må fikses
+🎅 verksmesteren - [LAV] `src/db.js:1-2` — kommentaren sier «de tre funksjonene nederst», men `transaksjon()` gjør dem fire (§3, 2024-09-10) · fant: lesbarhetsnissen
+🎅 verksmesteren - [LAV] `src/jobber/rydd-gamle-lister.js:15` — `innevarendeAr(na) - 1` gjemmer oppbevaringsregelen fra §9 (2026-11-18) i et magisk tall; gi den en navngitt konstant · fant: lesbarhetsnissen
+🎅 verksmesteren - [LAV] `src/jobber/rydd-gamle-lister.js:37` — `loggHendelse('rydding', resultat)` logger hele objektet (`forsteAr`, `provekjoring`), mens §9 (2026-11-18) sier «bare med antall». Ingen personopplysninger lekker, men ordlyden er strengere enn koden · fant: lesbarhetsnissen
+🎅 verksmesteren - [LAV] `src/jobber/rydd-gamle-lister.js:11`, `src/db.js:49`, `test/rydding.test.js:15,19` — funksjoner uten verb i navnet (`plassholdere`, `transaksjon`, `barn`, `liste`) (§3, 2024-09-10) · fant: lesbarhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Et menneske må sjekke (vet ikke)
+🎅 verksmesteren - §9 (2026-11-18) sier «et barn som ikke har noen ønskeliste igjen». Koden sletter bare barn som mistet en gammel liste i denne kjøringen; barn som aldri har hatt liste blir stående med navn, fødselsdato og adresse, og `test/rydding.test.js:31` låser dette. Fagrådet må avklare om §9 omfatter dem. · sikkerhetsnissen
+🎅 verksmesteren - `docs/drift.md` lister bare `sikkerhetskopi.js` under nattlige jobber, og sier nye jobber meldes til driften. PR-en lover at planleggeren tar jobben etter fletten — det ligger utenfor denne diffen og må sjekkes av driften. · lesbarhetsnissen, testnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Forslag (smak, ikke krav)
+🎅 verksmesteren - `src/jobber/rydd-gamle-lister.js:41-45` — ukjente flagg avvises ikke: `process.argv.includes('--provekjoring')` gjør at en skrivefeil (`--dry-run`) gir stille full sletting. Feil ut på ukjente argumenter. · sikkerhetsnissen, lesbarhetsnissen
+🎅 verksmesteren - `src/jobber/rydd-gamle-lister.js:15` — `forsteAr` er tvetydig; `forsteArSomBeholdes` er klarere. · lesbarhetsnissen
+🎅 verksmesteren - `src/db.js:48-51` — kommentaren «enten skjer alt, eller ingenting» bør si at `fn` må være synkron, siden `db.transaction` ikke avventer en `async fn`. · lesbarhetsnissen
+🎅 verksmesteren - `test/rydding.test.js:36` — `deepEqual` på hele resultatobjektet låser også `forsteAr`/`provekjoring`; assert på feltene enkeltvis. · lesbarhetsnissen
+🎅 verksmesteren - `src/jobber/rydd-gamle-lister.js:11,22,30-32` — alle ID-er bindes som parametere i én spørring. Ikke et problem ved dagens 1 130 lister (SQLite tåler langt flere), men verdt å vite hvis datamengden vokser mye. · sikkerhetsnissen
+🎅 verksmesteren 
+🎅 verksmesteren ### Tester som mangler
+🎅 verksmesteren - `src/db.js:49` — `transaksjon()` er aldri prøvd ved feil: ingen test av at alt ruller tilbake når en DELETE feiler. · testnissen
+🎅 verksmesteren - `test/rydding.test.js:37` — prøvekjøringstesten sjekker bare `lister`; den bør også asserte at `onsker` og `barn` er urørt, siden PR-en lover «uten å slette noe». · testnissen
+🎅 verksmesteren - `test/rydding.test.js:12` — ingen test nær årsskiftet; `innevarendeAr` regner i `Europe/Oslo`, så 31.12.2026 23:30 UTC skal gi `forsteAr = 2026`. · testnissen
+🎅 verksmesteren - `test/rydding.test.js:40-45` — testene deler tilstand og er rekkefølgeavhengige; isoler per test. · testnissen
+🎅 verksmesteren - testnissen foreslår ellers: barn med to gamle lister telles én gang, barn med bare én liste fra i fjor blir stående, og fersk DB med bare nye lister gir null slettinger.
+🎅 verksmesteren - Merk: §6 (2025-01-15) gjelder nye ruter, og PR-en legger ikke til noen rute — derfor ingen formelt §6-brudd.
+🎅 verksmesteren 
+🎅 verksmesteren ### Uenigheter og hva jeg avgjorde
+🎅 verksmesteren - testnissen satte HØY på to testhull (`src/db.js:49`, `test/rydding.test.js:37`). Jeg setter dem til LAV: HØY er forbeholdt sikkerhet, personvern, tap av data eller feil oppførsel for brukeren, og et testhull er ingen av delene når koden selv gjør det PR-en lover.
+🎅 verksmesteren - sikkerhetsnissen og lesbarhetsnissen er enige om at standardmodus uten sikkerhetsnett ikke er et §-brudd; jeg holder det som forslag.
+🎅 verksmesteren - sikkerhetsnissen fant ingen personopplysninger i loggen; lesbarhetsnissen påpeker at §9 likevel sier «bare med antall». Begge har rett: ingen lekkasje, men et LAV-avvik mot ordlyden.
+🎅 verksmesteren 
+🎅 verksmesteren ### Kontrollnissen
+🎅 verksmesteren - Sendte tilbake GODKJENT: alle linjenumre, §-henvisninger og datoer stemmer, og ingen falske alarmer (testverdien i `test/rydding.test.js:7` er ikke en hemmelighet, og SQL-en er parametrisert). Eneste merknad var at «nærmer seg SQLite sin grense» er svakt begrunnet — jeg dempet det forslaget til «verdt å vite hvis datamengden vokser mye». Ingenting fjernet fra listen ellers.
+🎅 verksmesteren 
+🎅 verksmesteren ```json
+🎅 verksmesteren {"pr": 213, "dom": "sjekkes", "funn": [
+🎅 verksmesteren   {"fil": "src/db.js", "linje": 1, "type": "brudd", "alvor": "lav", "tema": "kommentar sier tre funksjoner, er fire"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 15, "type": "brudd", "alvor": "lav", "tema": "magisk tall for oppbevaringsgrense"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 37, "type": "brudd", "alvor": "lav", "tema": "logger mer enn antall, jf. §9"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 11, "type": "brudd", "alvor": "lav", "tema": "funksjonsnavn uten verb"},
+🎅 verksmesteren   {"fil": "src/db.js", "linje": 49, "type": "brudd", "alvor": "lav", "tema": "funksjonsnavn uten verb"},
+🎅 verksmesteren   {"fil": "test/rydding.test.js", "linje": 15, "type": "brudd", "alvor": "lav", "tema": "hjelpefunksjoner uten verb"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 24, "type": "vet_ikke", "alvor": "lav", "tema": "barn uten liste noensinne, omfattes de av §9"},
+🎅 verksmesteren   {"fil": "docs/drift.md", "linje": 15, "type": "vet_ikke", "alvor": "lav", "tema": "jobb ikke lagt inn i planleggeren"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 42, "type": "forslag", "alvor": "lav", "tema": "ukjente CLI-flagg avvises ikke"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 15, "type": "forslag", "alvor": "lav", "tema": "tvetydig navn forsteAr"},
+🎅 verksmesteren   {"fil": "src/db.js", "linje": 48, "type": "forslag", "alvor": "lav", "tema": "kommentar mangler krav om synkron fn"},
+🎅 verksmesteren   {"fil": "test/rydding.test.js", "linje": 36, "type": "forslag", "alvor": "lav", "tema": "deepEqual låser hele resultatobjektet"},
+🎅 verksmesteren   {"fil": "src/jobber/rydd-gamle-lister.js", "linje": 11, "type": "forslag", "alvor": "lav", "tema": "mange bundne parametere i én spørring"},
+🎅 verksmesteren   {"fil": "src/db.js", "linje": 49, "type": "forslag", "alvor": "lav", "tema": "transaksjon uten test av tilbakerulling"},
+🎅 verksmesteren   {"fil": "test/rydding.test.js", "linje": 37, "type": "forslag", "alvor": "lav", "tema": "prøvekjøring sjekker ikke onsker og barn"},
+🎅 verksmesteren   {"fil": "test/rydding.test.js", "linje": 12, "type": "forslag", "alvor": "lav", "tema": "ingen test ved årsskiftet i norsk tid"},
+🎅 verksmesteren   {"fil": "test/rydding.test.js", "linje": 40, "type": "forslag", "alvor": "lav", "tema": "testene er rekkefølgeavhengige"}
+🎅 verksmesteren ]}
+🎅 verksmesteren ```
+
+🎄 32 kall til modellen, 255 662 tokens inn, 75 531 ut
