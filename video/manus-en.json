@@ -1,0 +1,167 @@
+{
+  "stemme": "orion",
+  "pause": 0.7,
+  "scener": [
+    {
+      "id": "01-problem",
+      "type": "bilde",
+      "del": "0:00 · Problemet",
+      "bilde": "bilder/tittel.png",
+      "over": "Gave I · Snill eller slem 📜",
+      "tittel": "Kodegjennomgang som sjekker listen to ganger",
+      "under": "Ønskelisten · tre pull requests · 8. desember",
+      "punkter": [
+        "Én anmelder prøver å se alt, og ser ikke alt",
+        "Seniorene skriver samme kommentar for tiende gang",
+        "Det handler om barns navn, fødselsdato og adresse"
+      ],
+      "tale": "Hi, and welcome to Naughty or Nice, our take on gift number one. The problem: a pull request lands in the Wishlist, the service where parents enter their kids' Christmas wishes. One human reviewer tries to catch everything at once, security, readability, tests, and on a busy Friday something slips through. The people who feel it are the senior developers, writing the same comment for the tenth time, and the children, whose names and addresses are in that database."
+    },
+    {
+      "id": "02-losning",
+      "type": "bilde",
+      "del": "0:30 · Løsningen",
+      "bilde": "bilder/panel.png",
+      "over": "Verkstedet",
+      "tittel": "Fire nisser og én verksmester",
+      "punkter": [
+        "🔐 sikkerhet · 🔍 lesbarhet · 🧪 tester, samtidig",
+        "✅ kontrollnissen sier nei til påstander uten dekning",
+        "🎅 verksmesteren avgjør: snill, slem eller sjekkes to ganger"
+      ],
+      "tale": "Our solution in one sentence: a panel of specialist elves reviews the change in parallel, a control elf fact-checks the draft against the diff, and the workshop master makes the call. Naughty, nice, or check it twice. Each elf has its own system prompt, its own tools and its own loop. Only the workshop master decides."
+    },
+    {
+      "id": "03-demo-oppdrag",
+      "type": "logg",
+      "del": "1:00 · Demo",
+      "tittel": "PR #212: deling, søk og eksport til Sledeposten",
+      "chip": "ekte kjøring, spilt av i høy fart",
+      "kommando": "python main.py \"PR #212 har kommet inn. Gå gjennom den og si om den er snill eller slem.\"",
+      "logg": "212-a",
+      "pr": "212",
+      "fra": 1,
+      "til": 64,
+      "tekster": [
+        "🎅 leser PR-en, og sender tre oppdrag i samme runde",
+        "📨 hvert oppdrag har PR-nummer, filer og hva som skal tilbake",
+        "⇉ nissene leser diff, retningslinjer og filer samtidig"
+      ],
+      "tale": "Here is a real run on pull request two twelve, played back fast. The workshop master reads the PR and then hands out three assignments in the same turn. Watch the envelopes: each elf gets a full brief, the PR number, the changed files, and exactly what to return, because an elf knows nothing except what is in its assignment. The three elves then run at the same time, each one reading the diff, the guidelines and the original files, and searching for where names are used."
+    },
+    {
+      "id": "04-demo-kontroll",
+      "type": "logg",
+      "del": "1:50 · Demo",
+      "tittel": "Kontrollnissen leser utkastet mot diffen",
+      "chip": "overlevering: 🎅 → ✅ → 🎅",
+      "kommando": "spor_kontrollnissen",
+      "logg": "212-b",
+      "pr": "212",
+      "fra": 155,
+      "til": 205,
+      "tekster": [
+        "🎅 sender hele utkastet til kontrollnissen",
+        "✅ sjekker hvert funn: står koden der? riktig linje? riktig paragraf?",
+        "Runde 1: SEND TILBAKE. Runde 2: GODKJENT"
+      ],
+      "tale": "Now the specialists report back, and the workshop master writes a draft. That draft goes to the control elf, whose only job is to say no. It checks every finding against the diff. Is the code really there? Is the line number right? Is the cited guideline the newest one? In round one it sent the draft back: a wrong line number, a wrong paragraph, and a claim about silent empty exports that the code did not support. The master fixed it, and round two came back approved."
+    },
+    {
+      "id": "05-demo-dom",
+      "type": "logg",
+      "del": "2:40 · Demo",
+      "tittel": "Anmeldelsen et menneske orker å lese",
+      "chip": "🔴 SLEM",
+      "kommando": "verksmesterens anmeldelse",
+      "logg": "212-c",
+      "pr": "212",
+      "fra": 239,
+      "til": 290,
+      "tekster": [
+        "Må fikses: eiersjekk mangler, nøkkel i koden, SQL-injeksjon i søk",
+        "Vet ikke: fødselsdato til Sledeposten, lisensen til csv-skriver",
+        "Uenigheter avgjort, med begrunnelse"
+      ],
+      "tale": "The verdict: naughty. Must fix: anyone logged in can create a share link to someone else's child's wishlist, because the new route never checks ownership. There is a live API key in the code, and the search route pastes user input straight into SQL. But notice the I don't know section. The birth dates sent to the delivery partner, and the license of the new CSV library, can't be decided from the data, so a human has to check. And where two elves disagreed, the master explains its decision."
+    },
+    {
+      "id": "06-dommer",
+      "type": "dommer",
+      "del": "3:25 · Alle tre",
+      "tittel": "Ikke alle er slemme",
+      "kort": [
+        {
+          "pr": "212",
+          "dom": "slem",
+          "tittel": "Deling, søk og eksport",
+          "funn": [
+            "Ingen sjekkEier på delingslenken",
+            "Sledeposten-nøkkel i koden",
+            "Søketekst limt inn i SQL",
+            "e.message til klienten: §5 (2025) slår §4 (2024)"
+          ]
+        },
+        {
+          "pr": "213",
+          "dom": "sjekkes",
+          "tittel": "Rydd bort gamle ønskelister",
+          "funn": [
+            "Dynamisk SQL, men bare med plassholdere",
+            "Slettingen er det §9 (nov. 2026) krever",
+            "Vet ikke: §9 sier barn uten liste slettes, PR-en lar nye barn stå",
+            "Navn uten verb: LAV, stopper ikke fletting"
+          ]
+        },
+        {
+          "pr": "214",
+          "dom": "slem",
+          "tittel": "Endre og flytte ønsker",
+          "funn": [
+            "Kan flytte ønsker til andres liste",
+            "PATCH med bare tittel nuller lenke og prioritet",
+            "Taket på antall ønsker sjekkes ikke ved flytting"
+          ]
+        }
+      ],
+      "tale": "We ran the same workshop on all three pull requests. Two twelve is naughty. Two fourteen is naughty too: you can move a wish onto another family's list, and a partial update silently resets the priority, the exact problem the PR claims to fix. Two thirteen, the cleanup job, looks scary, deleting children's data with dynamic SQL. The elves saw that it uses placeholders and does what the newest guideline demands, so there are no high severity findings. But it asks a human one fair question: should a new child who has not made a list yet be deleted too? Check it twice."
+    },
+    {
+      "id": "07-bygget",
+      "type": "diagram",
+      "del": "3:55 · Slik er det bygget",
+      "tittel": "Verkstedet: nisser som verktøy",
+      "punkter": [
+        "Python · ingen rammeverk",
+        "nisse() = en agent som et verktøy",
+        "Cloudflare Workers AI · DeepSeek V4.1 Flash"
+      ],
+      "tale": "How it is built: plain Python, no framework. An elf is just a tool for the workshop master, but behind that tool runs a full agent loop. One design choice: when the model asks for several tools in one turn, we run them in parallel threads, so the three specialists work at the same time. And the whole thing runs on DeepSeek on Cloudflare Workers AI, where cached tokens make a looping agent very cheap."
+    },
+    {
+      "id": "08-feller",
+      "type": "maling",
+      "del": "4:20 · Fellene",
+      "tittel": "Målt mot fellene",
+      "punkter": [
+        "Nyeste dato vinner: §5 (2025) over §4 (2024)",
+        "Testverdier er ikke hemmeligheter",
+        "Vår feil: navnebrudd gjorde #213 slem. Nå: alvor HØY/LAV, og #213 sjekkes to ganger"
+      ],
+      "tale": "We measured it against our own answer key with every trap we found. The workshop caught all eleven traps in the two naughty pull requests, including the subtle one where two guidelines disagree and the newest date wins. It also flags extra findings, mostly low severity naming. Being honest: our first run called the cleanup job naughty over naming nitpicks. We added severity, high or low, and now only high severity makes a PR naughty. Our key says nice, the workshop says check twice. We can live with that."
+    },
+    {
+      "id": "09-slutt",
+      "type": "bilde",
+      "del": "4:45 · Neste steg",
+      "bilde": "bilder/avslutning.png",
+      "over": "Neste steg",
+      "tittel": "Rett inn i pull requesten",
+      "punkter": [
+        "Post funnene som PR-kommentarer via GitHub-API",
+        "Kjør målingen i CI når promptene endres"
+      ],
+      "tale": "Next step: post the findings as real review comments on GitHub, and run the measurement in CI every time a prompt changes. Merry Christmas from the workshop!"
+    }
+  ]
+}

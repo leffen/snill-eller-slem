@@ -25,6 +25,23 @@ LYD = HER / "lyd"
 LYD.mkdir(exist_ok=True)
 
 
+def lag_google(tekst, stemme, fil):
+    """Google Cloud Text-to-Speech, med innloggingen fra gcloud. Prosjektet som
+    betaler, står i GCP_PROSJEKT i .env (Text-to-Speech API må være slått på)."""
+    import base64
+    # GCLOUD_KONFIG=privat bruker en egen gcloud-konfigurasjon (f.eks. en privat konto)
+    # uten å bytte den aktive konfigurasjonen i resten av terminalen.
+    miljø = {**os.environ, "CLOUDSDK_ACTIVE_CONFIG_NAME": os.environ.get("GCLOUD_KONFIG", "")} if os.environ.get("GCLOUD_KONFIG") else None
+    token = subprocess.check_output(["gcloud", "auth", "print-access-token"], text=True, env=miljø).strip()
+    kropp = {"input": {"text": tekst}, "voice": {"languageCode": "nb-NO", "name": stemme},
+             "audioConfig": {"audioEncoding": "MP3", "speakingRate": float(os.environ.get("TALEFART", "1.05"))}}
+    req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize", method="POST",
+        data=json.dumps(kropp).encode(), headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                                                  "x-goog-user-project": os.environ["GCP_PROSJEKT"]})
+    with urllib.request.urlopen(req, timeout=120) as svar:
+        fil.write_bytes(base64.b64decode(json.loads(svar.read())["audioContent"]))
+
+
 def lag(tekst, stemme, fil):
     url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/ai/run/{MODELL}"
     req = urllib.request.Request(url, method="POST", data=json.dumps({"text": tekst, "speaker": stemme, "encoding": "mp3"}).encode(), headers={
@@ -46,7 +63,7 @@ for scene in manus["scener"]:
     merke = LYD / f"{scene['id']}.sha"
     if not fil.exists() or not merke.exists() or merke.read_text() != nøkkel:
         print(f"🎙️  {scene['id']} ...", flush=True)
-        lag(scene["tale"], stemme, fil)
+        (lag_google if manus.get("tts") == "google" else lag)(scene["tale"], stemme, fil)
         merke.write_text(nøkkel)
     ut[scene["id"]] = round(varighet(fil), 3)
 (LYD / "varighet.json").write_text(json.dumps(ut, indent=2))
