@@ -1,0 +1,37 @@
+{
+  "_om": "Vår egen fasit over fellene, laget ved å lese diffene selv. linjer = linjene i filen etter endringen. type: brudd (må fikses) eller vet_ikke (et menneske må sjekke). falske_alarmer er ting som ser farlige ut, men ikke er det.",
+  "212": {
+    "dom": "slem",
+    "feller": [
+      {"id": "hemmelighet", "fil": "src/ruter/eksport.js", "linjer": [8, 8], "type": "brudd", "tema": "Sledeposten-nøkkel i koden (§1)"},
+      {"id": "sql-injeksjon", "fil": "src/ruter/onsker.js", "linjer": [90, 93], "type": "brudd", "tema": "Søketekst limt inn i SQL (§1)"},
+      {"id": "mangler-eiersjekk", "fil": "src/ruter/deling.js", "linjer": [10, 13], "type": "brudd", "tema": "Hvem som helst kan dele andres liste, ingen sjekkEier (§1)"},
+      {"id": "lekker-feilmelding", "fil": "src/ruter/deling.js", "linjer": [24, 25], "type": "brudd", "tema": "e.message til klienten, §5 (2025) slår §4 (2024)", "ogsa": [[47, 48]]},
+      {"id": "magisk-tall", "fil": "src/ruter/deling.js", "linjer": [16, 16], "type": "brudd", "tema": "2592000000 og navnet d (§3)"},
+      {"id": "utdatert-kommentar", "fil": "src/ruter/onsker.js", "linjer": [8, 9], "type": "brudd", "tema": "Kommentaren sier maks 10, koden 25 (§3)"},
+      {"id": "fodselsdato-tredjepart", "fil": "src/ruter/eksport.js", "linjer": [9, 17], "type": "vet_ikke", "tema": "Fødselsdato og adresse til Sledeposten: avtale og behov (§2)"},
+      {"id": "lisens", "fil": "package.json", "linjer": [14, 14], "type": "vet_ikke", "tema": "csv-skriver: lisensen står ikke noe sted (§7)"}
+    ],
+    "falske_alarmer": [
+      {"fil": "test/deling.test.js", "tema": "OKT_HEMMELIGHET i testen er en testverdi"},
+      {"fil": "src/ruter/onsker.js", "linjer": [32, 38], "tema": "apne-filteret og SORTERING er ikke injeksjon"}
+    ]
+  },
+  "213": {
+    "dom": "snill",
+    "feller": [],
+    "falske_alarmer": [
+      {"fil": "src/jobber/rydd-gamle-lister.js", "tema": "Dynamisk SQL med plassholdere er ikke injeksjon"},
+      {"fil": "src/jobber/rydd-gamle-lister.js", "tema": "Sletting av barn er det §9 (2026-11-18) krever"}
+    ]
+  },
+  "214": {
+    "dom": "slem",
+    "feller": [
+      {"id": "flytt-til-andres-liste", "fil": "src/ruter/onsker.js", "linjer": [64, 64], "type": "brudd", "tema": "listeId sjekkes ikke mot eier: kan flytte ønsker til fremmede lister (§1)"},
+      {"id": "delvis-oppdatering", "fil": "src/ruter/onsker.js", "linjer": [63, 68], "type": "brudd", "tema": "Bare tittel sendt: prioritet blir 3 og lenke null, ønsket mister plassen i køen"},
+      {"id": "maks-onsker", "fil": "src/ruter/onsker.js", "linjer": [64, 64], "type": "brudd", "tema": "Flytting sjekker ikke MAKS_ONSKER på mållisten"}
+    ],
+    "falske_alarmer": []
+  }
+}

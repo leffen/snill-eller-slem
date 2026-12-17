@@ -195,6 +195,42 @@ les_retningslinjer = {
     "kjør": _les_retningslinjer,
 }
 
+
+def _repo_sti(fil):
+    """Stien kommer fra modellen. Den skal ikke kunne peke ut av data/repo/."""
+    s = re.sub(r"^\./", "", str(fil or "").strip())
+    sti = (REPO / s).resolve()
+    if not s or Path(s).is_absolute() or (sti != REPO.resolve() and REPO.resolve() not in sti.parents):
+        raise ValueError(f"«{fil}» er utenfor kodeprosjektet. Bruk en sti som src/app.js.")
+    return sti
+
+
+def _alle_filer():
+    return sorted(str(p.relative_to(REPO)) for p in REPO.rglob("*") if p.is_file())
+
+
+def _les_fil(fil):
+    sti = _repo_sti(fil)
+    if not sti.is_file():
+        raise ValueError(f"Fant ikke «{fil}» (nye filer i PR-en finnes ikke her, se les_diff). Filene er: {', '.join(_alle_filer())}")
+    linjer = sti.read_text(encoding="utf-8").split("\n")
+    if linjer and linjer[-1] == "":
+        linjer.pop()
+    return "\n".join(_vis(" ", f"{i:>4}", l) for i, l in enumerate(linjer, 1))
+
+
+def _finn_bruk(navn):
+    navn = str(navn or "")
+    if not navn.strip():
+        raise ValueError("Oppgi et navn å søke etter.")
+    treff = []
+    for rel in _alle_filer():
+        for i, linje in enumerate((REPO / rel).read_text(encoding="utf-8", errors="replace").split("\n"), 1):
+            if navn in linje:
+                treff.append({"fil": rel, "linje": i, "tekst": linje.strip()})
+    return treff or f"Ingen treff på «{navn}» i prosjektet før pull requesten."
+
+
 les_fil = {
     "definisjon": {
         "name": "les_fil",
@@ -209,12 +245,7 @@ les_fil = {
             "required": ["fil"],
         },
     },
-    # TODO: Les filen fra data/repo/ (REPO over) og returner den med linjenummer
-    # foran hver linje, på samme form som les_diff («  12 | kode»). Stien kommer
-    # fra modellen, så sørg for at den ikke kan peke ut av data/repo/ (../ eller
-    # absolutt sti). Finnes ikke filen, kast en feil (raise ValueError) som lister
-    # filene som finnes.
-    "kjør": None,
+    "kjør": _les_fil,
 }
 
 finn_bruk = {
@@ -230,8 +261,5 @@ finn_bruk = {
             "required": ["navn"],
         },
     },
-    # TODO: Gå gjennom alle filene under data/repo/ (også undermapper) og returner
-    # hver linje som inneholder navn, som {"fil", "linje", "tekst"}, der fil er
-    # stien relativt til data/repo/. Ingen treff er et svar, ikke en feil.
-    "kjør": None,
+    "kjør": _finn_bruk,
 }
