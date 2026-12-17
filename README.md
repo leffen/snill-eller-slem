@@ -1,3 +1,15 @@
+# 🎅 Team Krankel: Snill eller slem i Python
+
+**Verkstedet:** 🎅 verksmesteren deler ut PR-en til 🔐 sikkerhetsnissen, 🔍 lesbarhetsnissen og 🧪 testnissen, som jobber samtidig (parallelle tråder i `python/agent.py`). ✅ kontrollnissen leser utkastet mot diffen og sender det tilbake til påstandene holder. Dommen er snill, slem eller sjekkes to ganger, med alvorsgrad HØY/LAV og «vet ikke» der dataene ikke holder.
+
+- **Måling:** `python male.py` kjører alle tre PR-ene og sammenligner med `maling/fasit.json`: 11/11 feller funnet i #212 og #214. #213 gir «sjekkes to ganger» (fasit: snill). Loggene ligger i `maling/`.
+- **PR-kommentarer:** `python poster.py 212 <pr-url>` poster anmeldelsen på fil og linje, se [#1](https://github.com/leffen/snill-eller-slem/pull/1) og [#2](https://github.com/leffen/snill-eller-slem/pull/2).
+- **Modell:** DeepSeek V4.1 Flash på Cloudflare Workers AI (`python/cloudflare.py`). `.env` trenger `CLOUDFLARE_ACCOUNT_ID` og `CLOUDFLARE_API_TOKEN`.
+- **Kjør:** `cd python && pip install -r requirements.txt && python main.py "PR #214 har kommet inn. Er den snill eller slem?"`
+- **Demovideo:** `video/` (manus, Google TTS, React + framer-motion, Playwright-screencast, musikk fra Suno).
+
+---
+
 # 📜 Snill eller slem
 
 ![Megakart over oppgaven](kart.jpg)

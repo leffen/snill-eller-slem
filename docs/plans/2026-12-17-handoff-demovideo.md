@@ -35,3 +35,9 @@ Julehackaton javaBin, Gave I «Snill eller slem», Python. Videofrist **21:00**
 3. Vis videoen til brukeren, få godkjenning.
 4. Spør om teamnavn og repolenke; fork `jule-hackaton-2026/snill-eller-slem` og push
    (krever brukerens ja), last opp innen 21:00.
+
+## Status 20:08
+- Ferdig: `video/snill-eller-slem-demo-musikk.mp4` (4:34, norsk humor-manus, Chirp3-HD Puck,
+  Suno-spor «Nissenes kodegjennomgang (instrumental)» fa49f2e4). Uten musikk: `snill-eller-slem-demo.mp4`.
+- Repo: https://github.com/leffen/snill-eller-slem (fork). Nivå 3 PR-kommentarer: PR #1 (212) og #2 (214).
+- Brukeren laster opp selv (teamnavn Krankel). Videoen sier fortsatt «neste steg: kommentarer i GitHub».
