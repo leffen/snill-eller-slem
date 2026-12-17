@@ -1,5 +1,5 @@
 {
-  "stemme": "nb-NO-Chirp3-HD-Charon",
+  "stemme": "nb-NO-Chirp3-HD-Puck",
   "pause": 0.7,
   "scener": [
     {
@@ -15,7 +15,7 @@
         "Seniorene skriver samme kommentar for tiende gang",
         "Det handler om barns navn, fødselsdato og adresse"
       ],
-      "tale": "Hei, og velkommen til Snill eller slem, vår løsning på gave nummer én. Problemet: En pull request kommer inn i Ønskelisten, tjenesten der foreldre legger inn barnas juleønsker. Én anmelder prøver å se alt på én gang, sikkerhet, lesbarhet og tester, og en travel fredag glipper noe. Det går ut over seniorutviklerne, som skriver den samme kommentaren for tiende gang, og over barna, som har navn og adresse i den databasen."
+      "tale": "God kveld, og velkommen til Snill eller slem! Her er problemet: Det er åttende desember, og en pull request ruller inn i Ønskelisten, tjenesten der foreldre legger inn barnas juleønsker. Én stakkars anmelder skal se alt på én gang. Sikkerhet, lesbarhet, tester. På en fredag. Rett før jul. Du skjønner hvor dette ender. Seniorene skriver den samme kommentaren for tiende gang, og et sted ligger navnet og adressen til et barn og venter på at noen skal glemme noe."
     },
     {
       "id": "02-losning",
@@ -29,7 +29,7 @@
         "✅ kontrollnissen sier nei til påstander uten dekning",
         "🎅 verksmesteren avgjør: snill, slem eller sjekkes to ganger"
       ],
-      "tale": "Løsningen i én setning: Et panel av spesialistnisser går gjennom endringen samtidig, en kontrollnisse sjekker utkastet mot diffen, og verksmesteren feller dommen. Snill, slem, eller sjekkes to ganger. Hver nisse har sin egen systemprompt, sine egne verktøy og sin egen løkke. Bare verksmesteren bestemmer."
+      "tale": "Så vi gjorde det nissene har gjort i århundrer: Vi delte opp jobben. Tre spesialistnisser går gjennom endringen samtidig. En kontrollnisse sjekker at de ikke finner på ting. Og verksmesteren feller dommen. Snill, slem, eller sjekkes to ganger. Hver nisse har sin egen systemprompt, sine egne verktøy og sin egen løkke. Og bare én bestemmer. Sånn er det på verkstedet."
     },
     {
       "id": "03-demo-oppdrag",
@@ -47,7 +47,7 @@
         "📨 hvert oppdrag har PR-nummer, filer og hva som skal tilbake",
         "⇉ nissene leser diff, retningslinjer og filer samtidig"
       ],
-      "tale": "Her er en ekte kjøring på pull request to hundre og tolv, spilt av i høy fart. Verksmesteren leser PR-en, og gir så tre oppdrag i samme runde. Legg merke til konvoluttene: Hver nisse får et fullstendig oppdrag, med PR-nummer, endrede filer og nøyaktig hva den skal svare, fordi en nisse bare vet det som står i oppdraget. Så jobber de tre nissene samtidig. Hver av dem leser diffen, retningslinjene og de opprinnelige filene, og søker etter hvor navnene brukes."
+      "tale": "Her er en ekte kjøring på PR to hundre og tolv, spilt av i høy fart, for ingen har tid til å se på en modell som tenker. Verksmesteren leser PR-en, og sender tre oppdrag i samme slengen. Se konvoluttene! Hver nisse får alt den trenger: PR-nummer, filer, og nøyaktig hva den skal levere. For en nisse er som en vikar som kom inn døra for fem minutter siden. Den vet ingenting som ikke står i oppdraget. Og så: tre nisser som leser diff, retningslinjer og kildekode, samtidig."
     },
     {
       "id": "04-demo-kontroll",
@@ -65,7 +65,7 @@
         "✅ sjekker hvert funn: står koden der? riktig linje? riktig paragraf?",
         "Runde 1: SEND TILBAKE. Runde 2: GODKJENT"
       ],
-      "tale": "Nå rapporterer spesialistene tilbake, og verksmesteren skriver et utkast. Utkastet går til kontrollnissen, som har én jobb: å si nei. Den sjekker hvert funn mot diffen. Står koden faktisk der? Stemmer linjenummeret? Er det den nyeste retningslinjen? I første runde sendte den utkastet tilbake: feil linjenummer, feil paragraf, og en påstand som koden ikke støttet. Verksmesteren rettet det, og i andre runde ble det godkjent."
+      "tale": "Spesialistene leverer, og verksmesteren skriver et utkast. Fornøyd? Ikke ennå. For nå kommer kontrollnissen. Den har én jobb, og den elsker den: å si nei. Står koden faktisk der? Stemmer linjenummeret? Er det den nyeste retningslinjen? Første runde: Send tilbake! Feil linje, feil paragraf, og en påstand koden rett og slett ikke dekker. Verksmesteren biter tennene sammen, retter opp, og i andre runde: godkjent. En kontrollnisse som alltid sier ja, er jo bare pynt."
     },
     {
       "id": "05-demo-dom",
@@ -83,7 +83,7 @@
         "Vet ikke: fødselsdato til Sledeposten, lisensen til csv-skriver",
         "Uenigheter avgjort, med begrunnelse"
       ],
-      "tale": "Dommen: slem. Må fikses: Hvem som helst som er logget inn, kan lage en delingslenke til et annet barns ønskeliste, fordi den nye ruten aldri sjekker eierskap. Det ligger en ekte API-nøkkel i koden, og søket limer brukerens tekst rett inn i SQL. Men legg merke til «vet ikke»-delen. Fødselsdatoene som sendes til Sledeposten, og lisensen til det nye CSV-biblioteket, kan ikke avgjøres ut fra dataene, så et menneske må sjekke. Og der to nisser var uenige, forklarer verksmesteren hvorfor den valgte som den gjorde."
+      "tale": "Og dommen er: slem. Veldig slem. Hvem som helst som er logget inn, kan dele et annet barns ønskeliste med hele verden, for ingen sjekker hvem som eier den. Det ligger en ekte API-nøkkel rett i koden. Og søket limer det brukeren skriver rett inn i SQL. Klassiker! Men legg merke til «vet ikke». Får Sledeposten lov til å få fødselsdatoen? Hvilken lisens har det nye CSV-biblioteket? Det står ikke i dataene, så verkstedet gjetter ikke. Det spør et menneske. Og der to nisser var uenige, forklarer verksmesteren hvorfor den valgte som den gjorde."
     },
     {
       "id": "06-dommer",
@@ -124,7 +124,7 @@
           ]
         }
       ],
-      "tale": "Vi kjørte det samme verkstedet på alle tre pull requestene. To hundre og tolv er slem. To hundre og fjorten er også slem: Du kan flytte et ønske over til en annen families liste, og en delvis oppdatering nullstiller prioriteten i det stille, akkurat det problemet PR-en sier den løser. To hundre og tretten, ryddejobben, ser skummel ut, med sletting av barns data og dynamisk SQL. Nissene så at den bruker plassholdere og gjør det den nyeste retningslinjen krever, så ingen alvorlige funn. Men den stiller et menneske ett rimelig spørsmål: Skal et nytt barn som ikke har laget en liste ennå, også slettes? Sjekkes to ganger."
+      "tale": "Vi kjørte verkstedet på alle tre. To hundre og tolv: slem. To hundre og fjorten: også slem. Du kan flytte et ønske over til nabofamiliens liste, og om du bare retter en skrivefeil, mister ønsket plassen i køen. Akkurat det PR-en lovet å fikse. Au. Og to hundre og tretten, ryddejobben? Den sletter barns data med dynamisk SQL, og ser skummel ut som en nisse i mørket. Men nissene så at den bruker plassholdere og gjør nøyaktig det den nyeste retningslinjen krever. Det eneste de lurte på: Skal et nytt barn som ikke har rukket å lage en liste ennå, slettes også? Godt spørsmål. Sjekkes to ganger."
     },
     {
       "id": "07-bygget",
@@ -136,7 +136,7 @@
         "nisse() = en agent som et verktøy",
         "Cloudflare Workers AI · DeepSeek V4.1 Flash"
       ],
-      "tale": "Slik er det bygget: ren Python, uten rammeverk. En nisse er bare et verktøy for verksmesteren, men bak verktøyet kjører en hel agentløkke. Ett designvalg: Når modellen ber om flere verktøy i samme runde, kjører vi dem i parallelle tråder, så de tre spesialistene jobber samtidig. Og alt kjører på DeepSeek i Cloudflare Workers AI, der mellomlagrede tokens gjør en agent som går i løkke, veldig billig."
+      "tale": "Slik er det bygget: ren Python, null rammeverk. En nisse er bare et verktøy for verksmesteren, men bak verktøyet går det en hel agentløkke. Ett designvalg vi er stolte av: Når modellen ber om flere verktøy på én gang, kjører vi dem i parallelle tråder. Tre nisser, ett kaffekrus. Og alt kjører på DeepSeek i Cloudflare Workers AI, der mellomlagrede tokens gjør en agent som går i løkke, nesten gratis. Nesten."
     },
     {
       "id": "08-feller",
@@ -148,7 +148,7 @@
         "Testverdier er ikke hemmeligheter",
         "Vår feil: navnebrudd gjorde #213 slem. Nå: alvor HØY/LAV, og #213 sjekkes to ganger"
       ],
-      "tale": "Vi målte det mot vår egen fasit, med alle fellene vi fant. Verkstedet fant alle elleve fellene i de to slemme pull requestene, også den lumske der to retningslinjer sier ulikt og den nyeste datoen vinner. Det melder også noen ekstra funn, mest små navnesaker. For å være ærlige: Første kjøring kalte ryddejobben slem på grunn av navn. Så vi la til alvorsgrad, høy eller lav, og nå er det bare høy alvorsgrad som gjør en PR slem. Fasiten vår sier snill, verkstedet sier sjekkes to ganger. Det kan vi leve med."
+      "tale": "Men virker det? Vi lagde vår egen fasit med alle fellene vi fant, og målte. Verkstedet fant alle elleve fellene i de to slemme PR-ene. Også den lumske, der to retningslinjer sier ulikt, og den nyeste datoen vinner. Og så må vi være ærlige: Første gang kalte verkstedet ryddejobben slem, fordi en funksjon het transaksjon i stedet for noe med et verb. Litt streng nisse, der. Så vi la til alvorsgrad. Nå er det bare alvorlige funn som gjør en PR slem. Fasiten sier snill, verkstedet sier sjekkes to ganger. Det kan vi leve med."
     },
     {
       "id": "09-slutt",
@@ -161,7 +161,7 @@
         "Post funnene som PR-kommentarer via GitHub-API",
         "Kjør målingen i CI når promptene endres"
       ],
-      "tale": "Neste steg: poste funnene som ekte kommentarer i GitHub, og kjøre målingen i CI hver gang en prompt endres. God jul fra verkstedet!"
+      "tale": "Neste steg: funnene rett inn som kommentarer i GitHub, og målingen i CI hver gang noen tukler med en prompt. God jul fra verkstedet. Og husk grøten til fjøsnissen!"
     }
   ],
   "tts": "google"
